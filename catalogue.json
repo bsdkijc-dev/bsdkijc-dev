@@ -1,0 +1,1559 @@
+{
+ "creator": {
+  "name": "Cecep Mustafa",
+  "orcid": "https://orcid.org/0000-0003-0037-497X",
+  "affiliation": "Indonesian Judicial College (IJC)"
+ },
+ "generated": "2026-12-01",
+ "counts": {
+  "kaggle_datasets": 45,
+  "kaggle_notebooks": 38,
+  "github_repositories": 25
+ },
+ "kaggle_datasets": [
+  {
+   "title": "Indonesia Access to Justice and Legal Aid",
+   "subtitle": "Verified BPHN, Badilum Posbakum, and Mahkamah Agung Prodeo statistics",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/indonesia-access-to-justice-and-legal-aid",
+   "doi": "10.34740/kaggle/ds/13685355",
+   "licence": "CC0: Public Domain",
+   "updated": "2026-11-29",
+   "bytes": 5330,
+   "tags": [
+    "government",
+    "law"
+   ],
+   "synthetic": false,
+   "repo": null,
+   "citation": "Mustafa, C. (2026). Indonesia Access to Justice and Legal Aid [Data set]. Kaggle. https://doi.org/10.34740/kaggle/ds/13685355",
+   "notebooks": [
+    "https://www.kaggle.com/code/judicialcollege/indonesia-access-to-justice-data-check"
+   ]
+  },
+  {
+   "title": "Indonesia Court Timeliness Benchmarks",
+   "subtitle": "Verified Supreme Court deciding vs minutation turnaround 2016-2026",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/indonesia-court-timeliness-benchmarks",
+   "doi": "10.34740/kaggle/dsv/23074868",
+   "licence": "CC0: Public Domain",
+   "updated": "2026-11-29",
+   "bytes": 4422,
+   "tags": [
+    "government",
+    "law"
+   ],
+   "synthetic": false,
+   "repo": null,
+   "citation": "Mustafa, C. (2026). Indonesia Court Timeliness Benchmarks [Data set]. Kaggle. https://doi.org/10.34740/kaggle/dsv/23074868",
+   "notebooks": [
+    "https://www.kaggle.com/code/judicialcollege/indonesia-court-timeliness-data-check"
+   ]
+  },
+  {
+   "title": "Indonesia Judicial Resources and Capacity",
+   "subtitle": "Verified Mahkamah Agung RI judge staffing, workload density, and budget data",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/indonesia-judicial-resources-and-capacity",
+   "doi": "10.34740/kaggle/dsv/23103690",
+   "licence": "CC0: Public Domain",
+   "updated": "2026-11-29",
+   "bytes": 4078,
+   "tags": [
+    "government",
+    "law"
+   ],
+   "synthetic": false,
+   "repo": null,
+   "citation": "Mustafa, C. (2026). Indonesia Judicial Resources and Capacity [Data set]. Kaggle. https://doi.org/10.34740/kaggle/dsv/23103690",
+   "notebooks": [
+    "https://www.kaggle.com/code/judicialcollege/indonesia-judicial-resources-data-check"
+   ]
+  },
+  {
+   "title": "Indonesia Judiciary Caseload 2015-2025",
+   "subtitle": "Verified Supreme Court & national caseload, clearance, and pending statistics",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/indonesia-judiciary-caseload-2015-2025",
+   "doi": "10.34740/kaggle/ds/13683672",
+   "licence": "CC0: Public Domain",
+   "updated": "2026-11-29",
+   "bytes": 10411,
+   "tags": [
+    "government",
+    "law"
+   ],
+   "synthetic": false,
+   "repo": null,
+   "citation": "Mustafa, C. (2026). Indonesia Judiciary Caseload 2015-2025 [Data set]. Kaggle. https://doi.org/10.34740/kaggle/ds/13683672",
+   "notebooks": [
+    "https://www.kaggle.com/code/judicialcollege/indonesia-judiciary-caseload-data-check"
+   ]
+  },
+  {
+   "title": "Indonesia Master Court Registry 2026 (v0.9)",
+   "subtitle": "Canonical registry of 906 Indonesian courts + 2026 PERKUSI 382 PN stats",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/indonesia-master-court-registry-2026",
+   "doi": "10.34740/kaggle/ds/13410482",
+   "licence": "CC BY 4.0",
+   "updated": "2026-11-19",
+   "bytes": 1164033,
+   "tags": [
+    "asia",
+    "government",
+    "law"
+   ],
+   "synthetic": false,
+   "repo": "indonesia-master-court-registry-2026",
+   "citation": "Mustafa, C. (2026). Indonesia Master Court Registry 2026 (v0.9) [Data set]. Kaggle. https://doi.org/10.34740/kaggle/ds/13410482",
+   "notebooks": []
+  },
+  {
+   "title": "IJC Global AI & Justice Innovation Universe",
+   "subtitle": "v3.0.0: AI-in-justice summaries, 46 jurisdictions + 100k generated proposals",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/ijc-global-ai-justice-universe",
+   "doi": "10.34740/kaggle/ds/13686570",
+   "licence": "CC BY 4.0",
+   "updated": "2026-11-26",
+   "bytes": 8631773,
+   "tags": [
+    "law",
+    "artificial intelligence"
+   ],
+   "synthetic": false,
+   "repo": "ijc-global-ai-justice-universe",
+   "citation": "Mustafa, C. (2026). IJC Global AI & Justice Innovation Universe [Data set]. Kaggle. https://doi.org/10.34740/kaggle/ds/13686570",
+   "notebooks": [
+    "https://www.kaggle.com/code/judicialcollege/ijc-global-ai-justice-universe-data-check"
+   ]
+  },
+  {
+   "title": "Mahkamah Agung RI FY 2023 Financial Audit",
+   "subtitle": "Audited financial statements of Mahkamah Agung RI, FY2023, as tables",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/mahkamah-agung-ri-financial-reconciliation-2023",
+   "doi": "10.34740/kaggle/ds/13384135",
+   "licence": "CC BY 4.0",
+   "updated": "2026-11-20",
+   "bytes": 62036,
+   "tags": [
+    "asia",
+    "finance",
+    "government",
+    "law"
+   ],
+   "synthetic": false,
+   "repo": "judicial-transparency-indonesia-2023",
+   "citation": "Mustafa, C. (2026). Mahkamah Agung RI FY 2023 Financial Audit [Data set]. Kaggle. https://doi.org/10.34740/kaggle/ds/13384135",
+   "notebooks": []
+  },
+  {
+   "title": "Mahkamah Agung RI FY 2024 Financial Audit",
+   "subtitle": "Audited financial statements of Mahkamah Agung RI, FY2024, as tables",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/mahkamah-agung-ri-financial-reconciliation-2024",
+   "doi": "10.34740/kaggle/ds/13383255",
+   "licence": "CC BY 4.0",
+   "updated": "2026-11-20",
+   "bytes": 62987,
+   "tags": [
+    "asia",
+    "finance",
+    "government",
+    "law"
+   ],
+   "synthetic": false,
+   "repo": "judicial-transparency-indonesia-2024",
+   "citation": "Mustafa, C. (2026). Mahkamah Agung RI FY 2024 Financial Audit [Data set]. Kaggle. https://doi.org/10.34740/kaggle/ds/13383255",
+   "notebooks": []
+  },
+  {
+   "title": "Mahkamah Agung RI FY 2025 Financial Audit",
+   "subtitle": "Audited financial statements of Mahkamah Agung RI, FY2025, as tables",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/mahkamah-agung-ri-financial-reconciliation-2025",
+   "doi": "10.34740/kaggle/ds/13382383",
+   "licence": "CC BY 4.0",
+   "updated": "2026-11-20",
+   "bytes": 91293,
+   "tags": [
+    "asia",
+    "finance",
+    "government",
+    "law"
+   ],
+   "synthetic": false,
+   "repo": "judicial-transparency-indonesia-2025",
+   "citation": "Mustafa, C. (2026). Mahkamah Agung RI FY 2025 Financial Audit [Data set]. Kaggle. https://doi.org/10.34740/kaggle/ds/13382383",
+   "notebooks": []
+  },
+  {
+   "title": "Indonesia Digital Justice Transformation",
+   "subtitle": "Verified e-Court, e-Berpadu, and e-Kasasi milestones 2018-2026",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/indonesia-digital-justice-transformation",
+   "doi": "10.34740/kaggle/dsv/22840677",
+   "licence": "CC0: Public Domain",
+   "updated": "2026-11-26",
+   "bytes": 3824,
+   "tags": [
+    "government",
+    "law"
+   ],
+   "synthetic": false,
+   "repo": null,
+   "citation": "Mustafa, C. (2026). Indonesia Digital Justice Transformation [Data set]. Kaggle. https://doi.org/10.34740/kaggle/dsv/22840677",
+   "notebooks": [
+    "https://www.kaggle.com/code/judicialcollege/indonesia-digital-justice-transformation-check"
+   ]
+  },
+  {
+   "title": "Indonesian Court Transparency Scorecard",
+   "subtitle": "MA RI judicial open data 2006-2025: annual, strategic and source-audit tables",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/indonesian-court-transparency-scorecard",
+   "doi": "10.34740/kaggle/dsv/22036381",
+   "licence": "CC BY 4.0",
+   "updated": "2026-11-12",
+   "bytes": 696253,
+   "tags": [
+    "asia",
+    "government",
+    "law"
+   ],
+   "synthetic": false,
+   "repo": null,
+   "citation": "Mustafa, C. (2026). Indonesian Court Transparency Scorecard [Data set]. Kaggle. https://doi.org/10.34740/kaggle/dsv/22036381",
+   "notebooks": [
+    "https://www.kaggle.com/code/judicialcollege/indonesian-court-transparency-eda"
+   ]
+  },
+  {
+   "title": "Indonesia Judicial Transparency and Accountability",
+   "subtitle": "Verified Direktori Putusan, Chamber harmonization, and SMAP data",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/indonesia-judicial-transparency-accountability",
+   "doi": "10.34740/kaggle/dsv/22840513",
+   "licence": "CC0: Public Domain",
+   "updated": "2026-11-26",
+   "bytes": 3758,
+   "tags": [
+    "government",
+    "law"
+   ],
+   "synthetic": false,
+   "repo": null,
+   "citation": "Mustafa, C. (2026). Indonesia Judicial Transparency and Accountability [Data set]. Kaggle. https://doi.org/10.34740/kaggle/dsv/22840513",
+   "notebooks": [
+    "https://www.kaggle.com/code/judicialcollege/indonesia-judicial-transparency-data-check"
+   ]
+  },
+  {
+   "title": "Japan Judicial Knowledge Audio Series",
+   "subtitle": "Texts and audio by Cecep Mustafa (IJC): Japanese courts and Indonesian reform",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/japan-judicial-knowledge-audio-series",
+   "doi": "10.34740/kaggle/dsv/22556315",
+   "licence": "CC BY 4.0",
+   "updated": "2026-11-21",
+   "bytes": 133853,
+   "tags": [
+    "government",
+    "law",
+    "japan",
+    "audio"
+   ],
+   "synthetic": false,
+   "repo": "japan-judicial-knowledge-audio-series",
+   "citation": "Mustafa, C. (2026). Japan Judicial Knowledge Audio Series [Data set]. Kaggle. https://doi.org/10.34740/kaggle/dsv/22556315",
+   "notebooks": []
+  },
+  {
+   "title": "IJC Four-Mode Judicial Knowledge Management System",
+   "subtitle": "Linked tables for traceable judicial knowledge: claims, evidence, quality gates",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/ijc-judicial-knowledge",
+   "doi": "10.34740/kaggle/ds/12475591",
+   "licence": "CC BY 4.0",
+   "updated": "2026-11-20",
+   "bytes": 12177,
+   "tags": [
+    "asia",
+    "government",
+    "law"
+   ],
+   "synthetic": false,
+   "repo": "ijc-pipeline",
+   "citation": "Mustafa, C. (2026). IJC Four-Mode Judicial Knowledge Management System [Data set]. Kaggle. https://doi.org/10.34740/kaggle/ds/12475591",
+   "notebooks": []
+  },
+  {
+   "title": "IJC Four-Mode Judicial Knowledge Management System (2026)",
+   "subtitle": "Electronic-evidence knowledge objects, claims and evidence for judicial AI",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/ijc-judicial-knowledge-2026",
+   "doi": "10.34740/kaggle/ds/12935632",
+   "licence": "CC BY 4.0",
+   "updated": "2026-11-20",
+   "bytes": 12177,
+   "tags": [
+    "asia",
+    "crime",
+    "education",
+    "law"
+   ],
+   "synthetic": false,
+   "repo": null,
+   "citation": "Mustafa, C. (2026). IJC Four-Mode Judicial Knowledge Management System (2026) [Data set]. Kaggle. https://doi.org/10.34740/kaggle/ds/12935632",
+   "notebooks": []
+  },
+  {
+   "title": "Judicial Knowledge Hub Wiki Export (Cecep Mustafa)",
+   "subtitle": "2,005 judicial-policy articles by Cecep Mustafa (IJC), CC BY-SA 4.0",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/judicial-knowledge-hub-wiki-export-cecep-mustafa",
+   "doi": "10.34740/kaggle/ds/13530737",
+   "licence": "CC BY-SA 4.0",
+   "updated": "2026-11-21",
+   "bytes": 7724537,
+   "tags": [
+    "education",
+    "government",
+    "law",
+    "nlp"
+   ],
+   "synthetic": false,
+   "repo": "judicial-knowledge-hub",
+   "citation": "Mustafa, C. (2026). Judicial Knowledge Hub Wiki Export (Cecep Mustafa) [Data set]. Kaggle. https://doi.org/10.34740/kaggle/ds/13530737",
+   "notebooks": []
+  },
+  {
+   "title": "Electronic-Evidence Knowledge Base for Judicial AI",
+   "subtitle": "Worked examples: electronic-evidence knowledge base for judicial AI training",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/comprehensive-judicial-analysis-2026",
+   "doi": "10.34740/kaggle/ds/12935901",
+   "licence": "CC BY 4.0",
+   "updated": "2026-11-20",
+   "bytes": 15315,
+   "tags": [
+    "asia",
+    "crime",
+    "education",
+    "law"
+   ],
+   "synthetic": false,
+   "repo": null,
+   "citation": "Mustafa, C. (2026). Electronic-Evidence Knowledge Base for Judicial AI [Data set]. Kaggle. https://doi.org/10.34740/kaggle/ds/12935901",
+   "notebooks": [
+    "https://www.kaggle.com/code/judicialcollege/electronic-evidence-knowledge-base-first-look"
+   ]
+  },
+  {
+   "title": "JPAIS Judicial Decisions & Legal Ontology",
+   "subtitle": "Pilot legal ontology, 8 Indonesian bankruptcy cases and a JPAIS retrieval test",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/jpais-judicial-corpus",
+   "doi": "10.34740/kaggle/ds/13052358",
+   "licence": "CC BY 4.0",
+   "updated": "2026-11-20",
+   "bytes": 7287,
+   "tags": [
+    "asia",
+    "government",
+    "law",
+    "nlp"
+   ],
+   "synthetic": false,
+   "repo": "JPAIS",
+   "citation": "Mustafa, C. (2026). JPAIS Judicial Decisions & Legal Ontology [Data set]. Kaggle. https://doi.org/10.34740/kaggle/ds/13052358",
+   "notebooks": []
+  },
+  {
+   "title": "JDCL Open Judicial Metadata Toolkit",
+   "subtitle": "Court registry schemas and completeness validation benchmarks",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/jdcl-open-judicial-metadata-toolkit",
+   "doi": "10.34740/kaggle/dsv/22717582",
+   "licence": "CC BY 4.0",
+   "updated": "2026-11-24",
+   "bytes": 1069,
+   "tags": [
+    "government",
+    "law",
+    "data cleaning"
+   ],
+   "synthetic": false,
+   "repo": "jdcl",
+   "citation": "Mustafa, C. (2026). JDCL Open Judicial Metadata Toolkit [Data set]. Kaggle. https://doi.org/10.34740/kaggle/dsv/22717582",
+   "notebooks": [
+    "https://www.kaggle.com/code/judicialcollege/jdcl-open-judicial-metadata-toolkit-data-check"
+   ]
+  },
+  {
+   "title": "JDCL UMKM Justice Survival Challenge",
+   "subtitle": "Synthetic UMKM survival and access-to-justice practice table (60 districts)",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/jdcl-umkm-justice-survival-challenge",
+   "doi": "10.34740/kaggle/dsv/22717577",
+   "licence": "CC BY 4.0",
+   "updated": "2026-11-24",
+   "bytes": 1359,
+   "tags": [
+    "business",
+    "law",
+    "economics"
+   ],
+   "synthetic": true,
+   "repo": "jdcl",
+   "citation": "Mustafa, C. (2026). JDCL UMKM Justice Survival Challenge [Data set]. Kaggle. https://doi.org/10.34740/kaggle/dsv/22717577",
+   "notebooks": [
+    "https://www.kaggle.com/code/judicialcollege/jdcl-umkm-justice-survival-challenge-data-check"
+   ]
+  },
+  {
+   "title": "MA Open Justice Integration Observatory P1",
+   "subtitle": "Cross-project P1 metadata, crosswalks & legal index",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/ma-open-justice-integration-observatory-p1",
+   "doi": "10.34740/kaggle/ds/13599933",
+   "licence": "CC BY 4.0",
+   "updated": "2026-11-24",
+   "bytes": 10428,
+   "tags": [
+    "government",
+    "law"
+   ],
+   "synthetic": false,
+   "repo": "ma-open-justice-public-prosperity",
+   "citation": "Mustafa, C. (2026). MA Open Justice Integration Observatory P1 [Data set]. Kaggle. https://doi.org/10.34740/kaggle/ds/13599933",
+   "notebooks": [
+    "https://www.kaggle.com/code/judicialcollege/ma-open-justice-integration-p1-data-check"
+   ]
+  },
+  {
+   "title": "Justice for UMKM Observatory Synthetic Pilot v1",
+   "subtitle": "UMKM legal register, unverified UMKM indicators and synthetic test data",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/justice-for-umkm-synthetic-pilot-v1",
+   "doi": "10.34740/kaggle/ds/13596972",
+   "licence": "CC BY 4.0",
+   "updated": "2026-11-23",
+   "bytes": 22332,
+   "tags": [
+    "business",
+    "law",
+    "economics",
+    "synthetic"
+   ],
+   "synthetic": true,
+   "repo": "justice-for-umkm-observatory",
+   "citation": "Mustafa, C. (2026). Justice for UMKM Observatory Synthetic Pilot v1 [Data set]. Kaggle. https://doi.org/10.34740/kaggle/ds/13596972",
+   "notebooks": [
+    "https://www.kaggle.com/code/judicialcollege/justice-for-umkm-pilot-v1-data-check"
+   ]
+  },
+  {
+   "title": "Indonesia Open Justice Observatory (2024-2025)",
+   "subtitle": "Indonesian judicial transparency indicators and case statistics (2024-2025).",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/indonesia-open-justice-observatory-2024-2025",
+   "doi": "10.34740/kaggle/ds/13596524",
+   "licence": "CC BY 4.0",
+   "updated": "2026-11-23",
+   "bytes": 27718,
+   "tags": [
+    "government",
+    "law"
+   ],
+   "synthetic": false,
+   "repo": "indonesia-open-justice-observatory",
+   "citation": "Mustafa, C. (2026). Indonesia Open Justice Observatory (2024-2025) [Data set]. Kaggle. https://doi.org/10.34740/kaggle/ds/13596524",
+   "notebooks": [
+    "https://www.kaggle.com/code/judicialcollege/iojo-2024-2025-version-2-data-review"
+   ]
+  },
+  {
+   "title": "People's Legal Knowledge Observatory (PLKO)",
+   "subtitle": "Indonesian legal source register, 12 JSON schemas, and synthetic fixtures",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/peoples-legal-knowledge-observatory",
+   "doi": "10.34740/kaggle/ds/13599037",
+   "licence": "CC BY 4.0",
+   "updated": "2026-11-24",
+   "bytes": 16819,
+   "tags": [
+    "government",
+    "law",
+    "synthetic"
+   ],
+   "synthetic": true,
+   "repo": "peoples-legal-knowledge-observatory",
+   "citation": "Mustafa, C. (2026). People's Legal Knowledge Observatory (PLKO) [Data set]. Kaggle. https://doi.org/10.34740/kaggle/ds/13599037",
+   "notebooks": [
+    "https://www.kaggle.com/code/judicialcollege/plko-data-check-and-first-look"
+   ]
+  },
+  {
+   "title": "ILJO v1.0: PHI Synthetic Pilot Dataset",
+   "subtitle": "Synthetic pilot dataset & pipeline for Indonesian PHI research",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/iljo-phi-synthetic-pilot-v1",
+   "doi": "10.34740/kaggle/ds/13594780",
+   "licence": "CC BY 4.0",
+   "updated": "2026-11-23",
+   "bytes": 15411,
+   "tags": [
+    "employment",
+    "government",
+    "law",
+    "synthetic"
+   ],
+   "synthetic": true,
+   "repo": "indonesia-labour-justice-observatory",
+   "citation": "Mustafa, C. (2026). ILJO v1.0: PHI Synthetic Pilot Dataset [Data set]. Kaggle. https://doi.org/10.34740/kaggle/ds/13594780",
+   "notebooks": [
+    "https://www.kaggle.com/code/judicialcollege/iljo-v1-0-phi-synthetic-pilot-first-look"
+   ]
+  },
+  {
+   "title": "Justice for the Last Mile Synthetic Pilot",
+   "subtitle": "P5 synthetic intervention and evaluation schemas",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/justice-for-the-last-mile-synthetic-pilot",
+   "doi": "10.34740/kaggle/dsv/22664938",
+   "licence": "CC BY 4.0",
+   "updated": "2026-11-23",
+   "bytes": 837,
+   "tags": [
+    "government",
+    "law",
+    "synthetic"
+   ],
+   "synthetic": true,
+   "repo": "justice-for-the-last-mile",
+   "citation": "Mustafa, C. (2026). Justice for the Last Mile Synthetic Pilot [Data set]. Kaggle. https://doi.org/10.34740/kaggle/dsv/22664938",
+   "notebooks": [
+    "https://www.kaggle.com/code/judicialcollege/justice-for-the-last-mile-pilot-data-check"
+   ]
+  },
+  {
+   "title": "JNPDI Judicial Integrity (Synthetic)",
+   "subtitle": "Synthetic test data: 10 judicial integrity indicators, Indonesia 2023-25",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/jnpdi-judicial-integrity",
+   "doi": "10.34740/kaggle/dsv/22656613",
+   "licence": "CC BY 4.0",
+   "updated": "2026-11-23",
+   "bytes": 3196,
+   "tags": [
+    "government",
+    "law",
+    "politics",
+    "synthetic"
+   ],
+   "synthetic": true,
+   "repo": "indonesia-judiciary-national-prosperity",
+   "citation": "Mustafa, C. (2026). JNPDI Judicial Integrity (Synthetic) [Data set]. Kaggle. https://doi.org/10.34740/kaggle/dsv/22656613",
+   "notebooks": [
+    "https://www.kaggle.com/code/judicialcollege/jnpdi-judicial-integrity-synthetic-first-look"
+   ]
+  },
+  {
+   "title": "JRC Observatory: Rural Justice Pilot NTB & Jabar",
+   "subtitle": "Public P1 rural justice pilot data (NTB & Jabar, 2014-2026)",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/justice-for-rural-communities-observatory-pilot",
+   "doi": "10.34740/kaggle/dsv/22662368",
+   "licence": "CC BY 4.0",
+   "updated": "2026-11-23",
+   "bytes": 15457,
+   "tags": [
+    "government",
+    "law",
+    "demographics"
+   ],
+   "synthetic": false,
+   "repo": "justice-for-rural-communities-observatory",
+   "citation": "Mustafa, C. (2026). JRC Observatory: Rural Justice Pilot NTB & Jabar [Data set]. Kaggle. https://doi.org/10.34740/kaggle/dsv/22662368",
+   "notebooks": [
+    "https://www.kaggle.com/code/judicialcollege/jrc-rural-justice-pilot-ntb-jabar-data-check"
+   ]
+  },
+  {
+   "title": "JNPDI Digital Judiciary (Synthetic)",
+   "subtitle": "Synthetic test data: 10 digital-court indicators, Indonesia 2023-25",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/jnpdi-digital-judiciary",
+   "doi": "10.34740/kaggle/dsv/22656604",
+   "licence": "CC BY 4.0",
+   "updated": "2026-11-23",
+   "bytes": 3112,
+   "tags": [
+    "government",
+    "law",
+    "internet",
+    "synthetic"
+   ],
+   "synthetic": true,
+   "repo": "indonesia-judiciary-national-prosperity",
+   "citation": "Mustafa, C. (2026). JNPDI Digital Judiciary (Synthetic) [Data set]. Kaggle. https://doi.org/10.34740/kaggle/dsv/22656604",
+   "notebooks": [
+    "https://www.kaggle.com/code/judicialcollege/jnpdi-digital-judiciary-synthetic-first-look"
+   ]
+  },
+  {
+   "title": "JNPDI Judicial Performance (Synthetic)",
+   "subtitle": "Synthetic test data: 10 court performance indicators, Indonesia 2023-25",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/jnpdi-judicial-performance",
+   "doi": "10.34740/kaggle/dsv/22656573",
+   "licence": "CC BY 4.0",
+   "updated": "2026-11-23",
+   "bytes": 3064,
+   "tags": [
+    "government",
+    "law",
+    "synthetic"
+   ],
+   "synthetic": true,
+   "repo": "indonesia-judiciary-national-prosperity",
+   "citation": "Mustafa, C. (2026). JNPDI Judicial Performance (Synthetic) [Data set]. Kaggle. https://doi.org/10.34740/kaggle/dsv/22656573",
+   "notebooks": [
+    "https://www.kaggle.com/code/judicialcollege/jnpdi-judicial-performance-synthetic-first-look"
+   ]
+  },
+  {
+   "title": "JNPDI Access to Justice (Synthetic)",
+   "subtitle": "Synthetic test data: 10 access-to-justice indicators, Indonesia 2023-25",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/jnpdi-access-to-justice",
+   "doi": "10.34740/kaggle/dsv/22656584",
+   "licence": "CC BY 4.0",
+   "updated": "2026-11-23",
+   "bytes": 3251,
+   "tags": [
+    "government",
+    "law",
+    "synthetic"
+   ],
+   "synthetic": true,
+   "repo": "indonesia-judiciary-national-prosperity",
+   "citation": "Mustafa, C. (2026). JNPDI Access to Justice (Synthetic) [Data set]. Kaggle. https://doi.org/10.34740/kaggle/dsv/22656584",
+   "notebooks": [
+    "https://www.kaggle.com/code/judicialcollege/jnpdi-access-to-justice-synthetic-first-look"
+   ]
+  },
+  {
+   "title": "JNPDI Economic Justice (Synthetic)",
+   "subtitle": "Synthetic test data: 10 business/economic justice indicators, Indonesia 2023-25",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/jnpdi-business-economic-justice",
+   "doi": "10.34740/kaggle/dsv/22656594",
+   "licence": "CC BY 4.0",
+   "updated": "2026-11-23",
+   "bytes": 3171,
+   "tags": [
+    "business",
+    "law",
+    "economics",
+    "synthetic"
+   ],
+   "synthetic": true,
+   "repo": "indonesia-judiciary-national-prosperity",
+   "citation": "Mustafa, C. (2026). JNPDI Economic Justice (Synthetic) [Data set]. Kaggle. https://doi.org/10.34740/kaggle/dsv/22656594",
+   "notebooks": [
+    "https://www.kaggle.com/code/judicialcollege/jnpdi-economic-justice-synthetic-first-look"
+   ]
+  },
+  {
+   "title": "IJRIO - Indonesia PERMA Master Registry",
+   "subtitle": "Registry of 107 Indonesian Supreme Court regulations (PERMA), 1980-2025",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/perma-master-registry",
+   "doi": "10.34740/kaggle/ds/13621600",
+   "licence": "CC BY 4.0",
+   "updated": "2026-11-24",
+   "bytes": 83372,
+   "tags": [
+    "government",
+    "law"
+   ],
+   "synthetic": false,
+   "repo": "indonesia-judicial-regulatory-impact-observatory",
+   "citation": "Mustafa, C. (2026). IJRIO - Indonesia PERMA Master Registry [Data set]. Kaggle. https://doi.org/10.34740/kaggle/ds/13621600",
+   "notebooks": [
+    "https://www.kaggle.com/code/judicialcollege/ijrio-perma-master-registry-data-check"
+   ]
+  },
+  {
+   "title": "Judicial Public Issues Registry",
+   "subtitle": "Documented problems in Indonesian court services, with source evidence",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/dsppo-01-judicial-public-issues",
+   "doi": "10.34740/kaggle/ds/13629285",
+   "licence": "CC BY 4.0",
+   "updated": "2026-12-01",
+   "bytes": 3735,
+   "tags": [
+    "government",
+    "law",
+    "nlp"
+   ],
+   "synthetic": false,
+   "repo": "digital-public-sentiment-participation-observatory",
+   "citation": "Mustafa, C. (2026). Judicial Public Issues Registry [Data set]. Kaggle. https://doi.org/10.34740/kaggle/ds/13629285",
+   "notebooks": [
+    "https://www.kaggle.com/code/judicialcollege/judicial-public-issues-registry-evidence-check"
+   ]
+  },
+  {
+   "title": "PERMA Discourse Topic Aggregates",
+   "subtitle": "Hand-coded topics in public discussion of Supreme Court regulations",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/dsppo-02-perma-discourse-topics",
+   "doi": "10.34740/kaggle/ds/13629290",
+   "licence": "CC BY 4.0",
+   "updated": "2026-11-30",
+   "bytes": 2670,
+   "tags": [
+    "government",
+    "law",
+    "nlp"
+   ],
+   "synthetic": false,
+   "repo": "digital-public-sentiment-participation-observatory",
+   "citation": "Mustafa, C. (2026). PERMA Discourse Topic Aggregates [Data set]. Kaggle. https://doi.org/10.34740/kaggle/ds/13629290",
+   "notebooks": [
+    "https://www.kaggle.com/code/judicialcollege/perma-discourse-topics-register-check"
+   ]
+  },
+  {
+   "title": "Judicial Service Accessibility Data",
+   "subtitle": "Official 2025 indicators of court access, legal aid and digital readiness",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/dsppo-03-judicial-accessibility",
+   "doi": "10.34740/kaggle/ds/13629292",
+   "licence": "CC BY 4.0",
+   "updated": "2026-11-30",
+   "bytes": 2350,
+   "tags": [
+    "government",
+    "law",
+    "tabular"
+   ],
+   "synthetic": false,
+   "repo": "digital-public-sentiment-participation-observatory",
+   "citation": "Mustafa, C. (2026). Judicial Service Accessibility Data [Data set]. Kaggle. https://doi.org/10.34740/kaggle/ds/13629292",
+   "notebooks": [
+    "https://www.kaggle.com/code/judicialcollege/judicial-service-accessibility-indicator-check"
+   ]
+  },
+  {
+   "title": "Judicial Stakeholder Participation",
+   "subtitle": "Supreme Court public consultations on draft PERMAs and who took part",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/dsppo-04-stakeholder-participation",
+   "doi": "10.34740/kaggle/ds/13629293",
+   "licence": "CC BY 4.0",
+   "updated": "2026-11-30",
+   "bytes": 3882,
+   "tags": [
+    "government",
+    "law"
+   ],
+   "synthetic": false,
+   "repo": "digital-public-sentiment-participation-observatory",
+   "citation": "Mustafa, C. (2026). Judicial Stakeholder Participation [Data set]. Kaggle. https://doi.org/10.34740/kaggle/ds/13629293",
+   "notebooks": [
+    "https://www.kaggle.com/code/judicialcollege/judicial-stakeholder-participation-consultations"
+   ]
+  },
+  {
+   "title": "Judicial Regulatory Implementation",
+   "subtitle": "PERMA registry and official metrics for Supreme Court implementation pilots",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/dsppo-05-regulatory-implementation",
+   "doi": "10.34740/kaggle/ds/13629297",
+   "licence": "CC BY 4.0",
+   "updated": "2026-11-30",
+   "bytes": 3670,
+   "tags": [
+    "government",
+    "law"
+   ],
+   "synthetic": false,
+   "repo": "digital-public-sentiment-participation-observatory",
+   "citation": "Mustafa, C. (2026). Judicial Regulatory Implementation [Data set]. Kaggle. https://doi.org/10.34740/kaggle/ds/13629297",
+   "notebooks": [
+    "https://www.kaggle.com/code/judicialcollege/judicial-regulatory-implementation-register-check"
+   ]
+  },
+  {
+   "title": "Ex-Post Judicial RIA Evidence",
+   "subtitle": "Triangulated regulatory impact assessment evidence for PERMA",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/dsppo-06-ex-post-ria-evidence",
+   "doi": "10.34740/kaggle/ds/13629300",
+   "licence": "CC BY 4.0",
+   "updated": "2026-11-30",
+   "bytes": 2454,
+   "tags": [
+    "government",
+    "law",
+    "tabular"
+   ],
+   "synthetic": false,
+   "repo": "digital-public-sentiment-participation-observatory",
+   "citation": "Mustafa, C. (2026). Ex-Post Judicial RIA Evidence [Data set]. Kaggle. https://doi.org/10.34740/kaggle/ds/13629300",
+   "notebooks": [
+    "https://www.kaggle.com/code/judicialcollege/ex-post-judicial-ria-evidence-register-check"
+   ]
+  },
+  {
+   "title": "PERMA Regulatory Reform Dataset",
+   "subtitle": "Recommendations to revise PERMA 1/2016 on mediation and the MA responses",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/dsppo-07-perma-reform-research",
+   "doi": "10.34740/kaggle/ds/13629305",
+   "licence": "CC BY 4.0",
+   "updated": "2026-11-30",
+   "bytes": 3248,
+   "tags": [
+    "government",
+    "law"
+   ],
+   "synthetic": false,
+   "repo": "digital-public-sentiment-participation-observatory",
+   "citation": "Mustafa, C. (2026). PERMA Regulatory Reform Dataset [Data set]. Kaggle. https://doi.org/10.34740/kaggle/ds/13629305",
+   "notebooks": [
+    "https://www.kaggle.com/code/judicialcollege/perma-1-2016-reform-recommendations-vs-responses"
+   ]
+  },
+  {
+   "title": "Indonesia Contempt of Court Research (2026)",
+   "subtitle": "Laws, court decisions, scholarship and comparative law on contempt of court",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/indonesia-contempt-of-court-research-2026",
+   "doi": "10.34740/kaggle/ds/13864226",
+   "licence": "CC BY 4.0",
+   "updated": "2026-12-01",
+   "bytes": 22054,
+   "tags": [
+    "asia",
+    "government",
+    "law",
+    "politics"
+   ],
+   "synthetic": false,
+   "repo": null,
+   "citation": "Mustafa, C. (2026). Indonesia Contempt of Court Research (2026) [Data set]. Kaggle. https://doi.org/10.34740/kaggle/ds/13864226",
+   "notebooks": [
+    "https://www.kaggle.com/code/judicialcollege/indonesia-contempt-of-court-integrity-check"
+   ]
+  },
+  {
+   "title": "JDCL Legal AI Citation Benchmark",
+   "subtitle": "Synthetic Indonesian PERMA retrieval and hallucination benchmark",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/jdcl-legal-ai-citation-benchmark",
+   "doi": "10.34740/kaggle/ds/13626072",
+   "licence": "CC BY 4.0",
+   "updated": "2026-12-01",
+   "bytes": 12321,
+   "tags": [
+    "law",
+    "nlp",
+    "text mining"
+   ],
+   "synthetic": true,
+   "repo": "jdcl",
+   "citation": "Mustafa, C. (2026). JDCL Legal AI Citation Benchmark [Data set]. Kaggle. https://doi.org/10.34740/kaggle/ds/13626072",
+   "notebooks": [
+    "https://www.kaggle.com/code/judicialcollege/jdcl-citation-benchmark-check-and-baselines"
+   ]
+  },
+  {
+   "title": "Indonesia Court Security Architecture",
+   "subtitle": "Conceptual zero-trust security architecture & synthetic demo for courts",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/indonesia-court-security-architecture-demo",
+   "doi": "10.34740/kaggle/ds/13864992",
+   "licence": "CC BY-SA 4.0",
+   "updated": "2026-12-01",
+   "bytes": 7805,
+   "tags": [
+    "asia",
+    "government",
+    "law",
+    "computer science"
+   ],
+   "synthetic": true,
+   "repo": null,
+   "citation": "Mustafa, C. (2026). Indonesia Court Security Architecture [Data set]. Kaggle. https://doi.org/10.34740/kaggle/ds/13864992",
+   "notebooks": [
+    "https://www.kaggle.com/code/judicialcollege/court-security-architecture-leak-scan"
+   ]
+  },
+  {
+   "title": "MA RI Landmark Decisions: Anonymised Excerpts",
+   "subtitle": "Anonymised excerpts of 26 Indonesian Supreme Court decisions",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/ma-ri-landmark-decisions-anonymised-excerpts",
+   "doi": "10.34740/kaggle/ds/13864599",
+   "licence": "CC BY 4.0",
+   "updated": "2026-12-01",
+   "bytes": 26191,
+   "tags": [
+    "asia",
+    "government",
+    "law",
+    "nlp"
+   ],
+   "synthetic": false,
+   "repo": null,
+   "citation": "Mustafa, C. (2026). MA RI Landmark Decisions: Anonymised Excerpts [Data set]. Kaggle. https://doi.org/10.34740/kaggle/ds/13864599",
+   "notebooks": [
+    "https://www.kaggle.com/code/judicialcollege/ma-ri-landmark-decisions-anonymisation-check"
+   ]
+  },
+  {
+   "title": "MA RI Landmark Decisions Pilot: Public Metadata",
+   "subtitle": "Privacy-safe metadata for 26 Supreme Court PK and cassation decisions",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/ma-ri-landmark-decisions-pilot-public-metadata",
+   "doi": "10.34740/kaggle/ds/13864091",
+   "licence": "CC BY 4.0",
+   "updated": "2026-12-01",
+   "bytes": 2186,
+   "tags": [
+    "government",
+    "law"
+   ],
+   "synthetic": false,
+   "repo": null,
+   "citation": "Mustafa, C. (2026). MA RI Landmark Decisions Pilot: Public Metadata [Data set]. Kaggle. https://doi.org/10.34740/kaggle/ds/13864091",
+   "notebooks": [
+    "https://www.kaggle.com/code/judicialcollege/ma-ri-landmark-decisions-privacy-check"
+   ]
+  }
+ ],
+ "kaggle_notebooks": [
+  {
+   "slug": "court-security-architecture-leak-scan",
+   "title": "Court Security Architecture: leak scan",
+   "url": "https://www.kaggle.com/code/judicialcollege/court-security-architecture-leak-scan",
+   "dataset": "indonesia-court-security-architecture-demo",
+   "citation": "Mustafa, C. (2026). Court Security Architecture: leak scan [Computer software]. Kaggle. https://www.kaggle.com/code/judicialcollege/court-security-architecture-leak-scan",
+   "dataset_url": "https://www.kaggle.com/datasets/judicialcollege/indonesia-court-security-architecture-demo"
+  },
+  {
+   "slug": "electronic-evidence-knowledge-base-first-look",
+   "title": "Electronic-Evidence Knowledge Base: First Look",
+   "url": "https://www.kaggle.com/code/judicialcollege/electronic-evidence-knowledge-base-first-look",
+   "dataset": "comprehensive-judicial-analysis-2026",
+   "citation": "Mustafa, C. (2026). Electronic-Evidence Knowledge Base: First Look [Computer software]. Kaggle. https://www.kaggle.com/code/judicialcollege/electronic-evidence-knowledge-base-first-look",
+   "dataset_url": "https://www.kaggle.com/datasets/judicialcollege/comprehensive-judicial-analysis-2026"
+  },
+  {
+   "slug": "ex-post-judicial-ria-evidence-register-check",
+   "title": "Ex-Post Judicial RIA Evidence: register check",
+   "url": "https://www.kaggle.com/code/judicialcollege/ex-post-judicial-ria-evidence-register-check",
+   "dataset": "dsppo-06-ex-post-ria-evidence",
+   "citation": "Mustafa, C. (2026). Ex-Post Judicial RIA Evidence: register check [Computer software]. Kaggle. https://www.kaggle.com/code/judicialcollege/ex-post-judicial-ria-evidence-register-check",
+   "dataset_url": "https://www.kaggle.com/datasets/judicialcollege/dsppo-06-ex-post-ria-evidence"
+  },
+  {
+   "slug": "ijc-global-ai-justice-universe-data-check",
+   "title": "IJC Global AI & Justice Universe: data check",
+   "url": "https://www.kaggle.com/code/judicialcollege/ijc-global-ai-justice-universe-data-check",
+   "dataset": "ijc-global-ai-justice-universe",
+   "citation": "Mustafa, C. (2026). IJC Global AI & Justice Universe: data check [Computer software]. Kaggle. https://www.kaggle.com/code/judicialcollege/ijc-global-ai-justice-universe-data-check",
+   "dataset_url": "https://www.kaggle.com/datasets/judicialcollege/ijc-global-ai-justice-universe"
+  },
+  {
+   "slug": "ijrio-perma-master-registry-data-check",
+   "title": "IJRIO PERMA Master Registry: data check",
+   "url": "https://www.kaggle.com/code/judicialcollege/ijrio-perma-master-registry-data-check",
+   "dataset": "perma-master-registry",
+   "citation": "Mustafa, C. (2026). IJRIO PERMA Master Registry: data check [Computer software]. Kaggle. https://www.kaggle.com/code/judicialcollege/ijrio-perma-master-registry-data-check",
+   "dataset_url": "https://www.kaggle.com/datasets/judicialcollege/perma-master-registry"
+  },
+  {
+   "slug": "iljo-v1-0-phi-synthetic-pilot-first-look",
+   "title": "ILJO v1.0 PHI Synthetic Pilot: first look",
+   "url": "https://www.kaggle.com/code/judicialcollege/iljo-v1-0-phi-synthetic-pilot-first-look",
+   "dataset": "iljo-phi-synthetic-pilot-v1",
+   "citation": "Mustafa, C. (2026). ILJO v1.0 PHI Synthetic Pilot: first look [Computer software]. Kaggle. https://www.kaggle.com/code/judicialcollege/iljo-v1-0-phi-synthetic-pilot-first-look",
+   "dataset_url": "https://www.kaggle.com/datasets/judicialcollege/iljo-phi-synthetic-pilot-v1"
+  },
+  {
+   "slug": "iojo-2024-2025-version-2-data-review",
+   "title": "IOJO 2024-2025: version 2 data review",
+   "url": "https://www.kaggle.com/code/judicialcollege/iojo-2024-2025-version-2-data-review",
+   "dataset": "indonesia-open-justice-observatory-2024-2025",
+   "citation": "Mustafa, C. (2026). IOJO 2024-2025: version 2 data review [Computer software]. Kaggle. https://www.kaggle.com/code/judicialcollege/iojo-2024-2025-version-2-data-review",
+   "dataset_url": "https://www.kaggle.com/datasets/judicialcollege/indonesia-open-justice-observatory-2024-2025"
+  },
+  {
+   "slug": "indonesia-access-to-justice-data-check",
+   "title": "Indonesia Access to Justice: data check",
+   "url": "https://www.kaggle.com/code/judicialcollege/indonesia-access-to-justice-data-check",
+   "dataset": "indonesia-access-to-justice-and-legal-aid",
+   "citation": "Mustafa, C. (2026). Indonesia Access to Justice: data check [Computer software]. Kaggle. https://www.kaggle.com/code/judicialcollege/indonesia-access-to-justice-data-check",
+   "dataset_url": "https://www.kaggle.com/datasets/judicialcollege/indonesia-access-to-justice-and-legal-aid"
+  },
+  {
+   "slug": "indonesia-contempt-of-court-integrity-check",
+   "title": "Indonesia Contempt of Court: integrity check",
+   "url": "https://www.kaggle.com/code/judicialcollege/indonesia-contempt-of-court-integrity-check",
+   "dataset": "indonesia-contempt-of-court-research-2026",
+   "citation": "Mustafa, C. (2026). Indonesia Contempt of Court: integrity check [Computer software]. Kaggle. https://www.kaggle.com/code/judicialcollege/indonesia-contempt-of-court-integrity-check",
+   "dataset_url": "https://www.kaggle.com/datasets/judicialcollege/indonesia-contempt-of-court-research-2026"
+  },
+  {
+   "slug": "indonesia-court-timeliness-data-check",
+   "title": "Indonesia Court Timeliness: data check",
+   "url": "https://www.kaggle.com/code/judicialcollege/indonesia-court-timeliness-data-check",
+   "dataset": "indonesia-court-timeliness-benchmarks",
+   "citation": "Mustafa, C. (2026). Indonesia Court Timeliness: data check [Computer software]. Kaggle. https://www.kaggle.com/code/judicialcollege/indonesia-court-timeliness-data-check",
+   "dataset_url": "https://www.kaggle.com/datasets/judicialcollege/indonesia-court-timeliness-benchmarks"
+  },
+  {
+   "slug": "indonesia-digital-justice-transformation-check",
+   "title": "Indonesia Digital Justice Transformation: check",
+   "url": "https://www.kaggle.com/code/judicialcollege/indonesia-digital-justice-transformation-check",
+   "dataset": "indonesia-digital-justice-transformation",
+   "citation": "Mustafa, C. (2026). Indonesia Digital Justice Transformation: check [Computer software]. Kaggle. https://www.kaggle.com/code/judicialcollege/indonesia-digital-justice-transformation-check",
+   "dataset_url": "https://www.kaggle.com/datasets/judicialcollege/indonesia-digital-justice-transformation"
+  },
+  {
+   "slug": "indonesia-judicial-resources-data-check",
+   "title": "Indonesia Judicial Resources: data check",
+   "url": "https://www.kaggle.com/code/judicialcollege/indonesia-judicial-resources-data-check",
+   "dataset": "indonesia-judicial-resources-and-capacity",
+   "citation": "Mustafa, C. (2026). Indonesia Judicial Resources: data check [Computer software]. Kaggle. https://www.kaggle.com/code/judicialcollege/indonesia-judicial-resources-data-check",
+   "dataset_url": "https://www.kaggle.com/datasets/judicialcollege/indonesia-judicial-resources-and-capacity"
+  },
+  {
+   "slug": "indonesia-judicial-transparency-data-check",
+   "title": "Indonesia Judicial Transparency: data check",
+   "url": "https://www.kaggle.com/code/judicialcollege/indonesia-judicial-transparency-data-check",
+   "dataset": "indonesia-judicial-transparency-accountability",
+   "citation": "Mustafa, C. (2026). Indonesia Judicial Transparency: data check [Computer software]. Kaggle. https://www.kaggle.com/code/judicialcollege/indonesia-judicial-transparency-data-check",
+   "dataset_url": "https://www.kaggle.com/datasets/judicialcollege/indonesia-judicial-transparency-accountability"
+  },
+  {
+   "slug": "indonesia-judiciary-caseload-data-check",
+   "title": "Indonesia Judiciary Caseload: data check",
+   "url": "https://www.kaggle.com/code/judicialcollege/indonesia-judiciary-caseload-data-check",
+   "dataset": "indonesia-judiciary-caseload-2015-2025",
+   "citation": "Mustafa, C. (2026). Indonesia Judiciary Caseload: data check [Computer software]. Kaggle. https://www.kaggle.com/code/judicialcollege/indonesia-judiciary-caseload-data-check",
+   "dataset_url": "https://www.kaggle.com/datasets/judicialcollege/indonesia-judiciary-caseload-2015-2025"
+  },
+  {
+   "slug": "indonesian-court-transparency-eda",
+   "title": "Indonesian Court Transparency EDA",
+   "url": "https://www.kaggle.com/code/judicialcollege/indonesian-court-transparency-eda",
+   "dataset": "indonesian-court-transparency-scorecard",
+   "citation": "Mustafa, C. (2026). Indonesian Court Transparency EDA [Computer software]. Kaggle. https://www.kaggle.com/code/judicialcollege/indonesian-court-transparency-eda",
+   "dataset_url": "https://www.kaggle.com/datasets/judicialcollege/indonesian-court-transparency-scorecard"
+  },
+  {
+   "slug": "jdcl-citation-benchmark-check-and-baselines",
+   "title": "JDCL Citation Benchmark: check and baselines",
+   "url": "https://www.kaggle.com/code/judicialcollege/jdcl-citation-benchmark-check-and-baselines",
+   "dataset": "jdcl-legal-ai-citation-benchmark",
+   "citation": "Mustafa, C. (2026). JDCL Citation Benchmark: check and baselines [Computer software]. Kaggle. https://www.kaggle.com/code/judicialcollege/jdcl-citation-benchmark-check-and-baselines",
+   "dataset_url": "https://www.kaggle.com/datasets/judicialcollege/jdcl-legal-ai-citation-benchmark"
+  },
+  {
+   "slug": "jdcl-open-judicial-metadata-toolkit-data-check",
+   "title": "JDCL Open Judicial Metadata Toolkit: data check",
+   "url": "https://www.kaggle.com/code/judicialcollege/jdcl-open-judicial-metadata-toolkit-data-check",
+   "dataset": "jdcl-open-judicial-metadata-toolkit",
+   "citation": "Mustafa, C. (2026). JDCL Open Judicial Metadata Toolkit: data check [Computer software]. Kaggle. https://www.kaggle.com/code/judicialcollege/jdcl-open-judicial-metadata-toolkit-data-check",
+   "dataset_url": "https://www.kaggle.com/datasets/judicialcollege/jdcl-open-judicial-metadata-toolkit"
+  },
+  {
+   "slug": "jdcl-umkm-justice-survival-challenge-data-check",
+   "title": "JDCL UMKM Justice Survival Challenge: data check",
+   "url": "https://www.kaggle.com/code/judicialcollege/jdcl-umkm-justice-survival-challenge-data-check",
+   "dataset": "jdcl-umkm-justice-survival-challenge",
+   "citation": "Mustafa, C. (2026). JDCL UMKM Justice Survival Challenge: data check [Computer software]. Kaggle. https://www.kaggle.com/code/judicialcollege/jdcl-umkm-justice-survival-challenge-data-check",
+   "dataset_url": "https://www.kaggle.com/datasets/judicialcollege/jdcl-umkm-justice-survival-challenge"
+  },
+  {
+   "slug": "jflm-2027-starter-baseline-fairness-audit",
+   "title": "JFLM 2027 starter: baseline + fairness audit",
+   "url": "https://www.kaggle.com/code/judicialcollege/jflm-2027-starter-baseline-fairness-audit",
+   "dataset": null,
+   "citation": "Mustafa, C. (2026). JFLM 2027 starter: baseline + fairness audit [Computer software]. Kaggle. https://www.kaggle.com/code/judicialcollege/jflm-2027-starter-baseline-fairness-audit",
+   "dataset_url": null
+  },
+  {
+   "slug": "jnpdi-access-to-justice-synthetic-first-look",
+   "title": "JNPDI Access to Justice (Synthetic): first look",
+   "url": "https://www.kaggle.com/code/judicialcollege/jnpdi-access-to-justice-synthetic-first-look",
+   "dataset": "jnpdi-access-to-justice",
+   "citation": "Mustafa, C. (2026). JNPDI Access to Justice (Synthetic): first look [Computer software]. Kaggle. https://www.kaggle.com/code/judicialcollege/jnpdi-access-to-justice-synthetic-first-look",
+   "dataset_url": "https://www.kaggle.com/datasets/judicialcollege/jnpdi-access-to-justice"
+  },
+  {
+   "slug": "jnpdi-digital-judiciary-synthetic-first-look",
+   "title": "JNPDI Digital Judiciary (Synthetic): first look",
+   "url": "https://www.kaggle.com/code/judicialcollege/jnpdi-digital-judiciary-synthetic-first-look",
+   "dataset": "jnpdi-digital-judiciary",
+   "citation": "Mustafa, C. (2026). JNPDI Digital Judiciary (Synthetic): first look [Computer software]. Kaggle. https://www.kaggle.com/code/judicialcollege/jnpdi-digital-judiciary-synthetic-first-look",
+   "dataset_url": "https://www.kaggle.com/datasets/judicialcollege/jnpdi-digital-judiciary"
+  },
+  {
+   "slug": "jnpdi-economic-justice-synthetic-first-look",
+   "title": "JNPDI Economic Justice (Synthetic): first look",
+   "url": "https://www.kaggle.com/code/judicialcollege/jnpdi-economic-justice-synthetic-first-look",
+   "dataset": "jnpdi-business-economic-justice",
+   "citation": "Mustafa, C. (2026). JNPDI Economic Justice (Synthetic): first look [Computer software]. Kaggle. https://www.kaggle.com/code/judicialcollege/jnpdi-economic-justice-synthetic-first-look",
+   "dataset_url": "https://www.kaggle.com/datasets/judicialcollege/jnpdi-business-economic-justice"
+  },
+  {
+   "slug": "jnpdi-judicial-integrity-synthetic-first-look",
+   "title": "JNPDI Judicial Integrity (Synthetic): first look",
+   "url": "https://www.kaggle.com/code/judicialcollege/jnpdi-judicial-integrity-synthetic-first-look",
+   "dataset": "jnpdi-judicial-integrity",
+   "citation": "Mustafa, C. (2026). JNPDI Judicial Integrity (Synthetic): first look [Computer software]. Kaggle. https://www.kaggle.com/code/judicialcollege/jnpdi-judicial-integrity-synthetic-first-look",
+   "dataset_url": "https://www.kaggle.com/datasets/judicialcollege/jnpdi-judicial-integrity"
+  },
+  {
+   "slug": "jnpdi-judicial-performance-synthetic-first-look",
+   "title": "JNPDI Judicial Performance (Synthetic): first look",
+   "url": "https://www.kaggle.com/code/judicialcollege/jnpdi-judicial-performance-synthetic-first-look",
+   "dataset": "jnpdi-judicial-performance",
+   "citation": "Mustafa, C. (2026). JNPDI Judicial Performance (Synthetic): first look [Computer software]. Kaggle. https://www.kaggle.com/code/judicialcollege/jnpdi-judicial-performance-synthetic-first-look",
+   "dataset_url": "https://www.kaggle.com/datasets/judicialcollege/jnpdi-judicial-performance"
+  },
+  {
+   "slug": "jrc-rural-justice-pilot-ntb-jabar-data-check",
+   "title": "JRC Rural Justice Pilot NTB & Jabar: data check",
+   "url": "https://www.kaggle.com/code/judicialcollege/jrc-rural-justice-pilot-ntb-jabar-data-check",
+   "dataset": "justice-for-rural-communities-observatory-pilot",
+   "citation": "Mustafa, C. (2026). JRC Rural Justice Pilot NTB & Jabar: data check [Computer software]. Kaggle. https://www.kaggle.com/code/judicialcollege/jrc-rural-justice-pilot-ntb-jabar-data-check",
+   "dataset_url": "https://www.kaggle.com/datasets/judicialcollege/justice-for-rural-communities-observatory-pilot"
+  },
+  {
+   "slug": "judicial-caseload-indonesia-exploratory-analysis",
+   "title": "Judicial Caseload Indonesia Exploratory Analysis",
+   "url": "https://www.kaggle.com/code/judicialcollege/judicial-caseload-indonesia-exploratory-analysis",
+   "dataset": null,
+   "citation": "Mustafa, C. (2026). Judicial Caseload Indonesia Exploratory Analysis [Computer software]. Kaggle. https://www.kaggle.com/code/judicialcollege/judicial-caseload-indonesia-exploratory-analysis",
+   "dataset_url": null
+  },
+  {
+   "slug": "judicial-public-issues-registry-evidence-check",
+   "title": "Judicial Public Issues Registry: evidence check",
+   "url": "https://www.kaggle.com/code/judicialcollege/judicial-public-issues-registry-evidence-check",
+   "dataset": "dsppo-01-judicial-public-issues",
+   "citation": "Mustafa, C. (2026). Judicial Public Issues Registry: evidence check [Computer software]. Kaggle. https://www.kaggle.com/code/judicialcollege/judicial-public-issues-registry-evidence-check",
+   "dataset_url": "https://www.kaggle.com/datasets/judicialcollege/dsppo-01-judicial-public-issues"
+  },
+  {
+   "slug": "judicial-regulatory-implementation-register-check",
+   "title": "Judicial Regulatory Implementation: register check",
+   "url": "https://www.kaggle.com/code/judicialcollege/judicial-regulatory-implementation-register-check",
+   "dataset": "dsppo-05-regulatory-implementation",
+   "citation": "Mustafa, C. (2026). Judicial Regulatory Implementation: register check [Computer software]. Kaggle. https://www.kaggle.com/code/judicialcollege/judicial-regulatory-implementation-register-check",
+   "dataset_url": "https://www.kaggle.com/datasets/judicialcollege/dsppo-05-regulatory-implementation"
+  },
+  {
+   "slug": "judicial-service-accessibility-indicator-check",
+   "title": "Judicial Service Accessibility: indicator check",
+   "url": "https://www.kaggle.com/code/judicialcollege/judicial-service-accessibility-indicator-check",
+   "dataset": "dsppo-03-judicial-accessibility",
+   "citation": "Mustafa, C. (2026). Judicial Service Accessibility: indicator check [Computer software]. Kaggle. https://www.kaggle.com/code/judicialcollege/judicial-service-accessibility-indicator-check",
+   "dataset_url": "https://www.kaggle.com/datasets/judicialcollege/dsppo-03-judicial-accessibility"
+  },
+  {
+   "slug": "judicial-stakeholder-participation-consultations",
+   "title": "Judicial Stakeholder Participation: consultations",
+   "url": "https://www.kaggle.com/code/judicialcollege/judicial-stakeholder-participation-consultations",
+   "dataset": "dsppo-04-stakeholder-participation",
+   "citation": "Mustafa, C. (2026). Judicial Stakeholder Participation: consultations [Computer software]. Kaggle. https://www.kaggle.com/code/judicialcollege/judicial-stakeholder-participation-consultations",
+   "dataset_url": "https://www.kaggle.com/datasets/judicialcollege/dsppo-04-stakeholder-participation"
+  },
+  {
+   "slug": "justice-for-umkm-pilot-v1-data-check",
+   "title": "Justice for UMKM Pilot v1: data check",
+   "url": "https://www.kaggle.com/code/judicialcollege/justice-for-umkm-pilot-v1-data-check",
+   "dataset": "justice-for-umkm-synthetic-pilot-v1",
+   "citation": "Mustafa, C. (2026). Justice for UMKM Pilot v1: data check [Computer software]. Kaggle. https://www.kaggle.com/code/judicialcollege/justice-for-umkm-pilot-v1-data-check",
+   "dataset_url": "https://www.kaggle.com/datasets/judicialcollege/justice-for-umkm-synthetic-pilot-v1"
+  },
+  {
+   "slug": "justice-for-the-last-mile-pilot-data-check",
+   "title": "Justice for the Last Mile Pilot: data check",
+   "url": "https://www.kaggle.com/code/judicialcollege/justice-for-the-last-mile-pilot-data-check",
+   "dataset": "justice-for-the-last-mile-synthetic-pilot",
+   "citation": "Mustafa, C. (2026). Justice for the Last Mile Pilot: data check [Computer software]. Kaggle. https://www.kaggle.com/code/judicialcollege/justice-for-the-last-mile-pilot-data-check",
+   "dataset_url": "https://www.kaggle.com/datasets/judicialcollege/justice-for-the-last-mile-synthetic-pilot"
+  },
+  {
+   "slug": "ma-open-justice-integration-p1-data-check",
+   "title": "MA Open Justice Integration P1: data check",
+   "url": "https://www.kaggle.com/code/judicialcollege/ma-open-justice-integration-p1-data-check",
+   "dataset": "ma-open-justice-integration-observatory-p1",
+   "citation": "Mustafa, C. (2026). MA Open Justice Integration P1: data check [Computer software]. Kaggle. https://www.kaggle.com/code/judicialcollege/ma-open-justice-integration-p1-data-check",
+   "dataset_url": "https://www.kaggle.com/datasets/judicialcollege/ma-open-justice-integration-observatory-p1"
+  },
+  {
+   "slug": "ma-ri-landmark-decisions-anonymisation-check",
+   "title": "MA RI Landmark Decisions: anonymisation check",
+   "url": "https://www.kaggle.com/code/judicialcollege/ma-ri-landmark-decisions-anonymisation-check",
+   "dataset": "ma-ri-landmark-decisions-anonymised-excerpts",
+   "citation": "Mustafa, C. (2026). MA RI Landmark Decisions: anonymisation check [Computer software]. Kaggle. https://www.kaggle.com/code/judicialcollege/ma-ri-landmark-decisions-anonymisation-check",
+   "dataset_url": "https://www.kaggle.com/datasets/judicialcollege/ma-ri-landmark-decisions-anonymised-excerpts"
+  },
+  {
+   "slug": "ma-ri-landmark-decisions-privacy-check",
+   "title": "MA RI Landmark Decisions: privacy check",
+   "url": "https://www.kaggle.com/code/judicialcollege/ma-ri-landmark-decisions-privacy-check",
+   "dataset": "ma-ri-landmark-decisions-pilot-public-metadata",
+   "citation": "Mustafa, C. (2026). MA RI Landmark Decisions: privacy check [Computer software]. Kaggle. https://www.kaggle.com/code/judicialcollege/ma-ri-landmark-decisions-privacy-check",
+   "dataset_url": "https://www.kaggle.com/datasets/judicialcollege/ma-ri-landmark-decisions-pilot-public-metadata"
+  },
+  {
+   "slug": "perma-1-2016-reform-recommendations-vs-responses",
+   "title": "PERMA 1/2016 reform: recommendations vs responses",
+   "url": "https://www.kaggle.com/code/judicialcollege/perma-1-2016-reform-recommendations-vs-responses",
+   "dataset": "dsppo-07-perma-reform-research",
+   "citation": "Mustafa, C. (2026). PERMA 1/2016 reform: recommendations vs responses [Computer software]. Kaggle. https://www.kaggle.com/code/judicialcollege/perma-1-2016-reform-recommendations-vs-responses",
+   "dataset_url": "https://www.kaggle.com/datasets/judicialcollege/dsppo-07-perma-reform-research"
+  },
+  {
+   "slug": "perma-discourse-topics-register-check",
+   "title": "PERMA Discourse Topics: register check",
+   "url": "https://www.kaggle.com/code/judicialcollege/perma-discourse-topics-register-check",
+   "dataset": "dsppo-02-perma-discourse-topics",
+   "citation": "Mustafa, C. (2026). PERMA Discourse Topics: register check [Computer software]. Kaggle. https://www.kaggle.com/code/judicialcollege/perma-discourse-topics-register-check",
+   "dataset_url": "https://www.kaggle.com/datasets/judicialcollege/dsppo-02-perma-discourse-topics"
+  },
+  {
+   "slug": "plko-data-check-and-first-look",
+   "title": "PLKO: data check and first look",
+   "url": "https://www.kaggle.com/code/judicialcollege/plko-data-check-and-first-look",
+   "dataset": "peoples-legal-knowledge-observatory",
+   "citation": "Mustafa, C. (2026). PLKO: data check and first look [Computer software]. Kaggle. https://www.kaggle.com/code/judicialcollege/plko-data-check-and-first-look",
+   "dataset_url": "https://www.kaggle.com/datasets/judicialcollege/peoples-legal-knowledge-observatory"
+  }
+ ],
+ "github_repositories": [
+  {
+   "name": "bsdkijc-dev",
+   "licence": null,
+   "updated": "2026-12-01",
+   "language": "HTML",
+   "pages": "https://bsdkijc-dev.github.io/bsdkijc-dev/",
+   "description": "This research portal (GitHub Pages site and profile README).",
+   "url": "https://github.com/bsdkijc-dev/bsdkijc-dev",
+   "doi": null,
+   "datasets": [],
+   "citation": "Mustafa, C. (2026). bsdkijc-dev [Computer software]. GitHub. https://github.com/bsdkijc-dev/bsdkijc-dev"
+  },
+  {
+   "name": "digital-public-sentiment-participation-observatory",
+   "licence": "MIT",
+   "updated": "2026-11-26",
+   "language": "Python",
+   "pages": null,
+   "description": "Research infrastructure linking public sentiment, stakeholder participation and ex-post Regulatory Impact Assessment (RIA) for Indonesian judicial policy.",
+   "url": "https://github.com/bsdkijc-dev/digital-public-sentiment-participation-observatory",
+   "doi": null,
+   "datasets": [
+    "dsppo-01-judicial-public-issues",
+    "dsppo-02-perma-discourse-topics",
+    "dsppo-03-judicial-accessibility",
+    "dsppo-04-stakeholder-participation",
+    "dsppo-05-regulatory-implementation",
+    "dsppo-06-ex-post-ria-evidence",
+    "dsppo-07-perma-reform-research"
+   ],
+   "citation": "Mustafa, C. (2026). digital-public-sentiment-participation-observatory [Computer software]. GitHub. https://github.com/bsdkijc-dev/digital-public-sentiment-participation-observatory"
+  },
+  {
+   "name": "ijc-global-ai-justice-universe",
+   "licence": "MIT",
+   "updated": "2026-11-26",
+   "language": "Python",
+   "pages": null,
+   "description": "Code and data for the IJC Global AI & Justice Innovation Universe.",
+   "url": "https://github.com/bsdkijc-dev/ijc-global-ai-justice-universe",
+   "doi": null,
+   "datasets": [
+    "ijc-global-ai-justice-universe"
+   ],
+   "citation": "Mustafa, C. (2026). ijc-global-ai-justice-universe [Computer software]. GitHub. https://github.com/bsdkijc-dev/ijc-global-ai-justice-universe"
+  },
+  {
+   "name": "ijc-pipeline",
+   "licence": "MIT",
+   "updated": "2026-12-01",
+   "language": "Python",
+   "pages": null,
+   "description": "Python ETL pipeline turning the IJC knowledge workbook into Kaggle CSVs, MediaWiki pages, Moodle question banks, Neo4j and Qdrant.",
+   "url": "https://github.com/bsdkijc-dev/ijc-pipeline",
+   "doi": null,
+   "datasets": [
+    "ijc-judicial-knowledge"
+   ],
+   "citation": "Mustafa, C. (2026). ijc-pipeline [Computer software]. GitHub. https://github.com/bsdkijc-dev/ijc-pipeline"
+  },
+  {
+   "name": "indonesia-judicial-regulatory-impact-observatory",
+   "licence": null,
+   "updated": "2026-11-26",
+   "language": "Python",
+   "pages": null,
+   "description": "Ex-post Regulatory Impact Assessment (RIA) and implementation evaluation of Supreme Court regulations (PERMA).",
+   "url": "https://github.com/bsdkijc-dev/indonesia-judicial-regulatory-impact-observatory",
+   "doi": null,
+   "datasets": [
+    "perma-master-registry"
+   ],
+   "citation": "Mustafa, C. (2026). indonesia-judicial-regulatory-impact-observatory [Computer software]. GitHub. https://github.com/bsdkijc-dev/indonesia-judicial-regulatory-impact-observatory"
+  },
+  {
+   "name": "indonesia-judiciary-national-prosperity",
+   "licence": "MIT",
+   "updated": "2026-11-26",
+   "language": "Python",
+   "pages": "https://bsdkijc-dev.github.io/indonesia-judiciary-national-prosperity/",
+   "description": "Data governance and indicator initiative on links between the judiciary and prosperity, with a validator and its own Pages portal.",
+   "url": "https://github.com/bsdkijc-dev/indonesia-judiciary-national-prosperity",
+   "doi": null,
+   "datasets": [
+    "jnpdi-judicial-integrity",
+    "jnpdi-digital-judiciary",
+    "jnpdi-judicial-performance",
+    "jnpdi-access-to-justice",
+    "jnpdi-business-economic-justice"
+   ],
+   "citation": "Mustafa, C. (2026). indonesia-judiciary-national-prosperity [Computer software]. GitHub. https://github.com/bsdkijc-dev/indonesia-judiciary-national-prosperity"
+  },
+  {
+   "name": "indonesia-labour-justice-observatory",
+   "licence": null,
+   "updated": "2026-11-26",
+   "language": "Python",
+   "pages": null,
+   "description": "Research pipeline on Industrial Relations Court (PHI) decisions and workers' access to justice; currently runs on synthetic pilot data.",
+   "url": "https://github.com/bsdkijc-dev/indonesia-labour-justice-observatory",
+   "doi": null,
+   "datasets": [
+    "iljo-phi-synthetic-pilot-v1"
+   ],
+   "citation": "Mustafa, C. (2026). indonesia-labour-justice-observatory [Computer software]. GitHub. https://github.com/bsdkijc-dev/indonesia-labour-justice-observatory"
+  },
+  {
+   "name": "indonesia-master-court-registry-2026",
+   "licence": "CC-BY-4.0",
+   "updated": "2026-11-26",
+   "language": "Python",
+   "pages": null,
+   "description": "Relational registry of Indonesian courts across the four judicial environments, reconciled with Mahkamah Agung decrees and 2026 PERKUSI statistics (verification status per court in the repository).",
+   "url": "https://github.com/bsdkijc-dev/indonesia-master-court-registry-2026",
+   "doi": null,
+   "datasets": [
+    "indonesia-master-court-registry-2026"
+   ],
+   "citation": "Mustafa, C. (2026). indonesia-master-court-registry-2026 [Computer software]. GitHub. https://github.com/bsdkijc-dev/indonesia-master-court-registry-2026"
+  },
+  {
+   "name": "indonesia-open-justice-observatory",
+   "licence": null,
+   "updated": "2026-11-26",
+   "language": "Python",
+   "pages": null,
+   "description": "Pipeline turning public Indonesian judicial records into reproducible transparency indicators, with zero-imputation validation.",
+   "url": "https://github.com/bsdkijc-dev/indonesia-open-justice-observatory",
+   "doi": null,
+   "datasets": [
+    "indonesia-open-justice-observatory-2024-2025"
+   ],
+   "citation": "Mustafa, C. (2026). indonesia-open-justice-observatory [Computer software]. GitHub. https://github.com/bsdkijc-dev/indonesia-open-justice-observatory"
+  },
+  {
+   "name": "japan-judicial-knowledge-audio-series",
+   "licence": null,
+   "updated": "2026-11-26",
+   "language": "HTML",
+   "pages": "https://bsdkijc-dev.github.io/japan-judicial-knowledge-audio-series/",
+   "description": "Twelve-episode comparative audio series and transcripts on Japanese civil mediation, court IT, legal aid and judicial AI governance.",
+   "url": "https://github.com/bsdkijc-dev/japan-judicial-knowledge-audio-series",
+   "doi": "10.5281/zenodo.24419950",
+   "datasets": [
+    "japan-judicial-knowledge-audio-series"
+   ],
+   "citation": "Mustafa, C. (2026). japan-judicial-knowledge-audio-series [Computer software]. GitHub. https://doi.org/10.5281/zenodo.24419950"
+  },
+  {
+   "name": "jdcl",
+   "licence": null,
+   "updated": "2026-11-26",
+   "language": "Python",
+   "pages": null,
+   "description": "Competition and benchmark lab for the Justice for the Last Mile Challenge 2027, with deterministic synthetic datasets and fairness checks.",
+   "url": "https://github.com/bsdkijc-dev/jdcl",
+   "doi": null,
+   "datasets": [
+    "jdcl-open-judicial-metadata-toolkit",
+    "jdcl-umkm-justice-survival-challenge",
+    "jdcl-legal-ai-citation-benchmark"
+   ],
+   "citation": "Mustafa, C. (2026). jdcl [Computer software]. GitHub. https://github.com/bsdkijc-dev/jdcl"
+  },
+  {
+   "name": "JPAIS",
+   "licence": "CC-BY-4.0",
+   "updated": "2026-12-01",
+   "language": "Python",
+   "pages": null,
+   "description": "Structured RAG platform combining Neo4j statutory graphs, Qdrant vector search and local inference for judicial policy analysis.",
+   "url": "https://github.com/bsdkijc-dev/JPAIS",
+   "doi": "10.5281/zenodo.24420147",
+   "datasets": [
+    "jpais-judicial-corpus"
+   ],
+   "citation": "Mustafa, C. (2026). JPAIS [Computer software]. GitHub. https://doi.org/10.5281/zenodo.24420147"
+  },
+  {
+   "name": "jpais-automation-suite",
+   "licence": "MIT",
+   "updated": "2026-11-26",
+   "language": "JavaScript",
+   "pages": "https://bsdkijc-dev.github.io/jpais-automation-suite/",
+   "description": "JavaScript and Google Apps Script automation for JPAIS document workflows and knowledge packages.",
+   "url": "https://github.com/bsdkijc-dev/jpais-automation-suite",
+   "doi": "10.5281/zenodo.24419989",
+   "datasets": [],
+   "citation": "Mustafa, C. (2026). jpais-automation-suite [Computer software]. GitHub. https://doi.org/10.5281/zenodo.24419989"
+  },
+  {
+   "name": "jpais-opai",
+   "licence": "MIT",
+   "updated": "2026-11-26",
+   "language": "Python",
+   "pages": null,
+   "description": "Starter operating system for the JPAIS multi-agent research organisation: charters, agent roles, templates and validation scripts.",
+   "url": "https://github.com/bsdkijc-dev/jpais-opai",
+   "doi": "10.5281/zenodo.24419997",
+   "datasets": [],
+   "citation": "Mustafa, C. (2026). jpais-opai [Computer software]. GitHub. https://doi.org/10.5281/zenodo.24419997"
+  },
+  {
+   "name": "judicial-knowledge-hub",
+   "licence": "CC-BY-SA-4.0",
+   "updated": "2026-11-26",
+   "language": "Python",
+   "pages": "https://bsdkijc-dev.github.io/judicial-knowledge-hub/",
+   "description": "Markdown, JSONL and static Pages export of the Judicial Knowledge Hub wiki articles.",
+   "url": "https://github.com/bsdkijc-dev/judicial-knowledge-hub",
+   "doi": "10.5281/zenodo.24419995",
+   "datasets": [
+    "judicial-knowledge-hub-wiki-export-cecep-mustafa"
+   ],
+   "citation": "Mustafa, C. (2026). judicial-knowledge-hub [Computer software]. GitHub. https://doi.org/10.5281/zenodo.24419995"
+  },
+  {
+   "name": "judicial-transparency-indonesia-2023",
+   "licence": "CC-BY-4.0",
+   "updated": "2026-11-26",
+   "language": "Python",
+   "pages": null,
+   "description": "CSV and Markdown tables from the audited FY 2023 financial statements of Mahkamah Agung RI.",
+   "url": "https://github.com/bsdkijc-dev/judicial-transparency-indonesia-2023",
+   "doi": "10.5281/zenodo.24420001",
+   "datasets": [
+    "mahkamah-agung-ri-financial-reconciliation-2023"
+   ],
+   "citation": "Mustafa, C. (2026). judicial-transparency-indonesia-2023 [Computer software]. GitHub. https://doi.org/10.5281/zenodo.24420001"
+  },
+  {
+   "name": "judicial-transparency-indonesia-2024",
+   "licence": "CC-BY-4.0",
+   "updated": "2026-11-26",
+   "language": "Shell",
+   "pages": null,
+   "description": "CSV and Markdown tables from the audited FY 2024 financial statements of Mahkamah Agung RI.",
+   "url": "https://github.com/bsdkijc-dev/judicial-transparency-indonesia-2024",
+   "doi": "10.5281/zenodo.24420270",
+   "datasets": [
+    "mahkamah-agung-ri-financial-reconciliation-2024"
+   ],
+   "citation": "Mustafa, C. (2026). judicial-transparency-indonesia-2024 [Computer software]. GitHub. https://doi.org/10.5281/zenodo.24420270"
+  },
+  {
+   "name": "judicial-transparency-indonesia-2025",
+   "licence": "CC-BY-4.0",
+   "updated": "2026-11-26",
+   "language": "Shell",
+   "pages": null,
+   "description": "CSV and Markdown tables from the audited FY 2025 financial statements of Mahkamah Agung RI.",
+   "url": "https://github.com/bsdkijc-dev/judicial-transparency-indonesia-2025",
+   "doi": "10.5281/zenodo.24420276",
+   "datasets": [
+    "mahkamah-agung-ri-financial-reconciliation-2025"
+   ],
+   "citation": "Mustafa, C. (2026). judicial-transparency-indonesia-2025 [Computer software]. GitHub. https://doi.org/10.5281/zenodo.24420276"
+  },
+  {
+   "name": "judiciary-policy-briefs",
+   "licence": null,
+   "updated": "2026-11-26",
+   "language": "Python",
+   "pages": "https://bsdkijc-dev.github.io/judiciary-policy-briefs/",
+   "description": "Indonesia Judiciary Open Data Initiative: policy briefs, caseload datasets and methodology.",
+   "url": "https://github.com/bsdkijc-dev/judiciary-policy-briefs",
+   "doi": null,
+   "datasets": [],
+   "citation": "Mustafa, C. (2026). judiciary-policy-briefs [Computer software]. GitHub. https://github.com/bsdkijc-dev/judiciary-policy-briefs"
+  },
+  {
+   "name": "justice-for-rural-communities-observatory",
+   "licence": null,
+   "updated": "2026-11-26",
+   "language": "Python",
+   "pages": null,
+   "description": "Research observatory on geographic, economic, digital and institutional barriers to justice for rural communities.",
+   "url": "https://github.com/bsdkijc-dev/justice-for-rural-communities-observatory",
+   "doi": null,
+   "datasets": [
+    "justice-for-rural-communities-observatory-pilot"
+   ],
+   "citation": "Mustafa, C. (2026). justice-for-rural-communities-observatory [Computer software]. GitHub. https://github.com/bsdkijc-dev/justice-for-rural-communities-observatory"
+  },
+  {
+   "name": "justice-for-the-last-mile",
+   "licence": "MIT",
+   "updated": "2026-11-26",
+   "language": "Python",
+   "pages": null,
+   "description": "Research and intervention design for access to justice in remote, island, low-income and underserved communities.",
+   "url": "https://github.com/bsdkijc-dev/justice-for-the-last-mile",
+   "doi": null,
+   "datasets": [
+    "justice-for-the-last-mile-synthetic-pilot"
+   ],
+   "citation": "Mustafa, C. (2026). justice-for-the-last-mile [Computer software]. GitHub. https://github.com/bsdkijc-dev/justice-for-the-last-mile"
+  },
+  {
+   "name": "justice-for-umkm-observatory",
+   "licence": "MIT",
+   "updated": "2026-11-26",
+   "language": "Python",
+   "pages": null,
+   "description": "Legal-economic observatory on how access to justice affects Indonesian micro and small enterprises (UMKM).",
+   "url": "https://github.com/bsdkijc-dev/justice-for-umkm-observatory",
+   "doi": null,
+   "datasets": [
+    "justice-for-umkm-synthetic-pilot-v1"
+   ],
+   "citation": "Mustafa, C. (2026). justice-for-umkm-observatory [Computer software]. GitHub. https://github.com/bsdkijc-dev/justice-for-umkm-observatory"
+  },
+  {
+   "name": "legal-ai-platform",
+   "licence": "MIT",
+   "updated": "2026-11-26",
+   "language": null,
+   "pages": null,
+   "description": "Docker Compose deployment configuration for a legal AI API with a Redis cache.",
+   "url": "https://github.com/bsdkijc-dev/legal-ai-platform",
+   "doi": "10.5281/zenodo.24420017",
+   "datasets": [],
+   "citation": "Mustafa, C. (2026). legal-ai-platform [Computer software]. GitHub. https://doi.org/10.5281/zenodo.24420017"
+  },
+  {
+   "name": "ma-open-justice-public-prosperity",
+   "licence": null,
+   "updated": "2026-11-26",
+   "language": "Jupyter Notebook",
+   "pages": null,
+   "description": "Framework connecting six access-to-justice observatories through shared metadata, provenance schemas and analysis modules.",
+   "url": "https://github.com/bsdkijc-dev/ma-open-justice-public-prosperity",
+   "doi": null,
+   "datasets": [
+    "ma-open-justice-integration-observatory-p1"
+   ],
+   "citation": "Mustafa, C. (2026). ma-open-justice-public-prosperity [Computer software]. GitHub. https://github.com/bsdkijc-dev/ma-open-justice-public-prosperity"
+  },
+  {
+   "name": "peoples-legal-knowledge-observatory",
+   "licence": "MIT",
+   "updated": "2026-11-26",
+   "language": "Python",
+   "pages": null,
+   "description": "Pipeline turning Indonesian legal sources across 12 domains into traceable, plain-language legal literacy resources.",
+   "url": "https://github.com/bsdkijc-dev/peoples-legal-knowledge-observatory",
+   "doi": null,
+   "datasets": [
+    "peoples-legal-knowledge-observatory"
+   ],
+   "citation": "Mustafa, C. (2026). peoples-legal-knowledge-observatory [Computer software]. GitHub. https://github.com/bsdkijc-dev/peoples-legal-knowledge-observatory"
+  }
+ ]
+}
