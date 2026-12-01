@@ -7,6 +7,11 @@ Affiliation: Indonesian Judicial College (IJC)
 ORCID: https://orcid.org/0000-0003-0037-497X
 GitHub: https://github.com/bsdkijc-dev
 Kaggle: https://www.kaggle.com/judicialcollege
+Google Scholar: https://scholar.google.com/citations?user=XN1a3B8AAAAJ
+SINTA: https://sinta.kemdiktisaintek.go.id/authors/profile/6974022
+Personal website: https://www.cecepmustafa.my.id/home (Judicial Knowledge & Education Hub)
+Full catalogue (45 datasets, 38 notebooks, 25 repositories): https://bsdkijc-dev.github.io/bsdkijc-dev/catalogue.html
+Catalogue as JSON: https://bsdkijc-dev.github.io/bsdkijc-dev/catalogue.json
 Licences: data CC BY 4.0; code MIT
 
 ## How to cite
