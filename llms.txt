@@ -73,6 +73,25 @@ Kaggle datasets (DataCite, publisher Kaggle):
 - JNPDI Economic Justice (Synthetic): https://doi.org/10.34740/kaggle/dsv/22656594
 - JNPDI Access to Justice (Synthetic): https://doi.org/10.34740/kaggle/dsv/22656584
 - JNPDI Judicial Performance (Synthetic): https://doi.org/10.34740/kaggle/dsv/22656573
+- Judicial Public Issues Registry (DSPPO-01): https://doi.org/10.34740/kaggle/ds/13629285
+- PERMA Discourse Topic Aggregates (DSPPO-02): https://doi.org/10.34740/kaggle/ds/13629290
+- Judicial Service Accessibility Data (DSPPO-03): https://doi.org/10.34740/kaggle/ds/13629292
+- Judicial Stakeholder Participation (DSPPO-04): https://doi.org/10.34740/kaggle/ds/13629293
+- Judicial Regulatory Implementation (DSPPO-05): https://doi.org/10.34740/kaggle/ds/13629297
+- Ex-Post Judicial RIA Evidence (DSPPO-06): https://doi.org/10.34740/kaggle/ds/13629300
+- PERMA Regulatory Reform Dataset (DSPPO-07): https://doi.org/10.34740/kaggle/ds/13629305
+- Indonesia Contempt of Court Research (2026): https://doi.org/10.34740/kaggle/ds/13864226
+- Indonesia Court Security Architecture (synthetic demo): https://doi.org/10.34740/kaggle/ds/13864992
+- JDCL Legal AI Citation Benchmark (synthetic): https://doi.org/10.34740/kaggle/ds/13626072
+- MA RI Landmark Decisions Pilot: Public Metadata: https://doi.org/10.34740/kaggle/ds/13864091
+- MA RI Landmark Decisions: Anonymised Excerpts: https://doi.org/10.34740/kaggle/ds/13864599
+- Indonesia Judicial Transparency and Accountability: https://doi.org/10.34740/kaggle/dsv/22840513
+- Indonesia Digital Justice Transformation: https://doi.org/10.34740/kaggle/dsv/22840677
+- Indonesia Access to Justice and Legal Aid: https://doi.org/10.34740/kaggle/ds/13685355
+- Indonesia Court Timeliness Benchmarks: https://doi.org/10.34740/kaggle/dsv/23074868
+- Indonesia Judicial Resources and Capacity: https://doi.org/10.34740/kaggle/dsv/23103690
+- Indonesia Judiciary Caseload 2015-2025: https://doi.org/10.34740/kaggle/ds/13683672
+- IJC Global AI & Justice Innovation Universe: https://doi.org/10.34740/kaggle/ds/13686570
 
 GitHub releases archived on Zenodo (DataCite, publisher Zenodo):
 - Japan Judicial Knowledge Audio Series: https://doi.org/10.5281/zenodo.24419950
