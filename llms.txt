@@ -117,6 +117,14 @@ Zenodo mirrors of the six source-verified datasets (DataCite, publisher Zenodo, 
 - PB-JUD-2026-005 Indonesia Judicial Transparency and Accountability: https://doi.org/10.5281/zenodo.24739954
 - PB-JUD-2026-006 Indonesia Digital Justice Transformation: https://doi.org/10.5281/zenodo.24739956
 
+The same six datasets on Hugging Face (dataset cards with DOIs and How to cite):
+- PB-JUD-2026-001: https://huggingface.co/datasets/cecepmustafa/indonesia-judiciary-caseload-2015-2025
+- PB-JUD-2026-002: https://huggingface.co/datasets/cecepmustafa/indonesia-access-to-justice-and-legal-aid
+- PB-JUD-2026-003: https://huggingface.co/datasets/cecepmustafa/indonesia-judicial-resources-and-capacity
+- PB-JUD-2026-004: https://huggingface.co/datasets/cecepmustafa/indonesia-court-timeliness-benchmarks
+- PB-JUD-2026-005: https://huggingface.co/datasets/cecepmustafa/indonesia-judicial-transparency-accountability
+- PB-JUD-2026-006: https://huggingface.co/datasets/cecepmustafa/indonesia-digital-justice-transformation
+
 Data paper describing the six datasets: Mustafa, C. (2026). Six source-verified open datasets on the Indonesian judiciary (2015-2026). SSRN preprint, abstract 7775721: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7775721
 
 All works are listed on ORCID: https://orcid.org/0000-0003-0037-497X
