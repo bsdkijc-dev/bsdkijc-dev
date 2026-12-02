@@ -109,4 +109,14 @@ GitHub releases archived on Zenodo (DataCite, publisher Zenodo):
 - Judicial Transparency Indonesia FY2024: https://doi.org/10.5281/zenodo.24420270
 - Judicial Transparency Indonesia FY2025: https://doi.org/10.5281/zenodo.24420276
 
+Zenodo mirrors of the six source-verified datasets (DataCite, publisher Zenodo, CC0, creator with ORCID):
+- PB-JUD-2026-001 Indonesia Judiciary Caseload 2015-2025: https://doi.org/10.5281/zenodo.24739932
+- PB-JUD-2026-002 Indonesia Access to Justice and Legal Aid: https://doi.org/10.5281/zenodo.24739938
+- PB-JUD-2026-003 Indonesia Judicial Resources and Capacity: https://doi.org/10.5281/zenodo.24739944
+- PB-JUD-2026-004 Indonesia Court Timeliness Benchmarks: https://doi.org/10.5281/zenodo.24739950
+- PB-JUD-2026-005 Indonesia Judicial Transparency and Accountability: https://doi.org/10.5281/zenodo.24739954
+- PB-JUD-2026-006 Indonesia Digital Justice Transformation: https://doi.org/10.5281/zenodo.24739956
+
+Data paper describing the six datasets: Mustafa, C. (2026). Six source-verified open datasets on the Indonesian judiciary (2015-2026). SSRN preprint, abstract 7775721: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7775721
+
 All works are listed on ORCID: https://orcid.org/0000-0003-0037-497X
