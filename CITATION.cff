@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Cecep Mustafa: Judicial Data & AI Research Portal"
+authors:
+  - family-names: Mustafa
+    given-names: Cecep
+    orcid: "https://orcid.org/0000-0003-0037-497X"
+    affiliation: "Indonesian Judicial College (IJC), Mahkamah Agung RI"
+type: software
+repository-code: "https://github.com/bsdkijc-dev/bsdkijc-dev"
+identifiers:
+  - type: url
+    value: "https://github.com/bsdkijc-dev/bsdkijc-dev"
+    description: "GitHub repository"
