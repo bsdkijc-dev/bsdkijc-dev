@@ -4,7 +4,7 @@
   "orcid": "https://orcid.org/0000-0003-0037-497X",
   "affiliation": "Indonesian Judicial College (IJC)"
  },
- "generated": "2026-12-02",
+ "generated": "2026-12-08",
  "counts": {
   "kaggle_datasets": 45,
   "kaggle_notebooks": 38,
@@ -1302,6 +1302,7 @@
    "description": "This research portal (GitHub Pages site and profile README).",
    "url": "https://github.com/bsdkijc-dev/bsdkijc-dev",
    "doi": null,
+   "swhid": "swh:1:snp:8ae4618b698d477b2388ae868bedea2c3eae3985",
    "datasets": [],
    "citation": "Mustafa, C. (2026). bsdkijc-dev [Computer software]. GitHub. https://github.com/bsdkijc-dev/bsdkijc-dev"
   },
@@ -1314,6 +1315,7 @@
    "description": "Research infrastructure linking public sentiment, stakeholder participation and ex-post Regulatory Impact Assessment (RIA) for Indonesian judicial policy.",
    "url": "https://github.com/bsdkijc-dev/digital-public-sentiment-participation-observatory",
    "doi": null,
+   "swhid": "swh:1:snp:be5bdfa9b14f67a74468207ef49f9ba99a2b190d",
    "datasets": [
     "dsppo-01-judicial-public-issues",
     "dsppo-02-perma-discourse-topics",
@@ -1334,6 +1336,7 @@
    "description": "Code and data for the IJC Global AI & Justice Innovation Universe.",
    "url": "https://github.com/bsdkijc-dev/ijc-global-ai-justice-universe",
    "doi": null,
+   "swhid": "swh:1:snp:f1a6f05cebcf7dda30476414db8daf6fbe0553f2",
    "datasets": [
     "ijc-global-ai-justice-universe"
    ],
@@ -1348,6 +1351,7 @@
    "description": "Python ETL pipeline turning the IJC knowledge workbook into Kaggle CSVs, MediaWiki pages, Moodle question banks, Neo4j and Qdrant.",
    "url": "https://github.com/bsdkijc-dev/ijc-pipeline",
    "doi": null,
+   "swhid": "swh:1:snp:34f011c5bd4a958bc4e88becd6938f99f47762d0",
    "datasets": [
     "ijc-judicial-knowledge"
    ],
@@ -1362,6 +1366,7 @@
    "description": "Ex-post Regulatory Impact Assessment (RIA) and implementation evaluation of Supreme Court regulations (PERMA).",
    "url": "https://github.com/bsdkijc-dev/indonesia-judicial-regulatory-impact-observatory",
    "doi": null,
+   "swhid": "swh:1:snp:7b506fb00505be0fd16ddb1c4510da2ac3b54302",
    "datasets": [
     "perma-master-registry"
    ],
@@ -1376,6 +1381,7 @@
    "description": "Data governance and indicator initiative on links between the judiciary and prosperity, with a validator and its own Pages portal.",
    "url": "https://github.com/bsdkijc-dev/indonesia-judiciary-national-prosperity",
    "doi": null,
+   "swhid": "swh:1:snp:89b5aa110dae944b9c232e85c9498c28bcbe8df8",
    "datasets": [
     "jnpdi-judicial-integrity",
     "jnpdi-digital-judiciary",
@@ -1394,6 +1400,7 @@
    "description": "Research pipeline on Industrial Relations Court (PHI) decisions and workers' access to justice; currently runs on synthetic pilot data.",
    "url": "https://github.com/bsdkijc-dev/indonesia-labour-justice-observatory",
    "doi": null,
+   "swhid": "swh:1:snp:739d7c63cf569e33034b5c8d9d90774a75890db5",
    "datasets": [
     "iljo-phi-synthetic-pilot-v1"
    ],
@@ -1408,6 +1415,7 @@
    "description": "Relational registry of Indonesian courts across the four judicial environments, reconciled with Mahkamah Agung decrees and 2026 PERKUSI statistics (verification status per court in the repository).",
    "url": "https://github.com/bsdkijc-dev/indonesia-master-court-registry-2026",
    "doi": null,
+   "swhid": "swh:1:snp:b6af414312699e7dd7287db7c229e9b275d2d85d",
    "datasets": [
     "indonesia-master-court-registry-2026"
    ],
@@ -1422,6 +1430,7 @@
    "description": "Pipeline turning public Indonesian judicial records into reproducible transparency indicators, with zero-imputation validation.",
    "url": "https://github.com/bsdkijc-dev/indonesia-open-justice-observatory",
    "doi": null,
+   "swhid": "swh:1:snp:589cb7cb9d79825c2002c8cc18518b5752573a91",
    "datasets": [
     "indonesia-open-justice-observatory-2024-2025"
    ],
@@ -1436,6 +1445,7 @@
    "description": "Twelve-episode comparative audio series and transcripts on Japanese civil mediation, court IT, legal aid and judicial AI governance.",
    "url": "https://github.com/bsdkijc-dev/japan-judicial-knowledge-audio-series",
    "doi": "10.5281/zenodo.24419950",
+   "swhid": "swh:1:snp:eb723f910050af869e1e277024deeaab6d42da3d",
    "datasets": [
     "japan-judicial-knowledge-audio-series"
    ],
@@ -1450,6 +1460,7 @@
    "description": "Competition and benchmark lab for the Justice for the Last Mile Challenge 2027, with deterministic synthetic datasets and fairness checks.",
    "url": "https://github.com/bsdkijc-dev/jdcl",
    "doi": null,
+   "swhid": "swh:1:snp:2e28ea49cf73e1464d09234d61e36cc4324e6ad6",
    "datasets": [
     "jdcl-open-judicial-metadata-toolkit",
     "jdcl-umkm-justice-survival-challenge",
@@ -1466,6 +1477,7 @@
    "description": "Structured RAG platform combining Neo4j statutory graphs, Qdrant vector search and local inference for judicial policy analysis.",
    "url": "https://github.com/bsdkijc-dev/JPAIS",
    "doi": "10.5281/zenodo.24420147",
+   "swhid": "swh:1:snp:9de73059452ba00253bbb2076995c501f5b8bf81",
    "datasets": [
     "jpais-judicial-corpus"
    ],
@@ -1480,6 +1492,7 @@
    "description": "JavaScript and Google Apps Script automation for JPAIS document workflows and knowledge packages.",
    "url": "https://github.com/bsdkijc-dev/jpais-automation-suite",
    "doi": "10.5281/zenodo.24419989",
+   "swhid": "swh:1:snp:d53549c641fea50f9e3bdcd7cf6d3633f9c1bb27",
    "datasets": [],
    "citation": "Mustafa, C. (2026). jpais-automation-suite [Computer software]. GitHub. https://doi.org/10.5281/zenodo.24419989"
   },
@@ -1492,6 +1505,7 @@
    "description": "Starter operating system for the JPAIS multi-agent research organisation: charters, agent roles, templates and validation scripts.",
    "url": "https://github.com/bsdkijc-dev/jpais-opai",
    "doi": "10.5281/zenodo.24419997",
+   "swhid": "swh:1:snp:b9b823b0060deb811241721296fd1fcfbaae3490",
    "datasets": [],
    "citation": "Mustafa, C. (2026). jpais-opai [Computer software]. GitHub. https://doi.org/10.5281/zenodo.24419997"
   },
@@ -1504,6 +1518,7 @@
    "description": "Markdown, JSONL and static Pages export of the Judicial Knowledge Hub wiki articles.",
    "url": "https://github.com/bsdkijc-dev/judicial-knowledge-hub",
    "doi": "10.5281/zenodo.24419995",
+   "swhid": "swh:1:snp:0bc37824cfb58cf1abdc99f2808c12ae1fb1908f",
    "datasets": [
     "judicial-knowledge-hub-wiki-export-cecep-mustafa"
    ],
@@ -1518,6 +1533,7 @@
    "description": "CSV and Markdown tables from the audited FY 2023 financial statements of Mahkamah Agung RI.",
    "url": "https://github.com/bsdkijc-dev/judicial-transparency-indonesia-2023",
    "doi": "10.5281/zenodo.24420001",
+   "swhid": "swh:1:snp:121f0cd933bf32dcac7bea9a7f030f3c786bcd1b",
    "datasets": [
     "mahkamah-agung-ri-financial-reconciliation-2023"
    ],
@@ -1532,6 +1548,7 @@
    "description": "CSV and Markdown tables from the audited FY 2024 financial statements of Mahkamah Agung RI.",
    "url": "https://github.com/bsdkijc-dev/judicial-transparency-indonesia-2024",
    "doi": "10.5281/zenodo.24420270",
+   "swhid": "swh:1:snp:1ed5057685a3f5a492debe5155926141e645c51a",
    "datasets": [
     "mahkamah-agung-ri-financial-reconciliation-2024"
    ],
@@ -1546,6 +1563,7 @@
    "description": "CSV and Markdown tables from the audited FY 2025 financial statements of Mahkamah Agung RI.",
    "url": "https://github.com/bsdkijc-dev/judicial-transparency-indonesia-2025",
    "doi": "10.5281/zenodo.24420276",
+   "swhid": "swh:1:snp:dd3742568800d235972ad89a034ea1c5ee743aff",
    "datasets": [
     "mahkamah-agung-ri-financial-reconciliation-2025"
    ],
@@ -1560,6 +1578,7 @@
    "description": "Indonesia Judiciary Open Data Initiative: policy briefs, caseload datasets and methodology.",
    "url": "https://github.com/bsdkijc-dev/judiciary-policy-briefs",
    "doi": null,
+   "swhid": "swh:1:snp:2b97e2967ba0232b6af9b9b243ed7a72e4e48c17",
    "datasets": [],
    "citation": "Mustafa, C. (2026). judiciary-policy-briefs [Computer software]. GitHub. https://github.com/bsdkijc-dev/judiciary-policy-briefs"
   },
@@ -1572,6 +1591,7 @@
    "description": "Research observatory on geographic, economic, digital and institutional barriers to justice for rural communities.",
    "url": "https://github.com/bsdkijc-dev/justice-for-rural-communities-observatory",
    "doi": null,
+   "swhid": "swh:1:snp:e3b8f48b33070826b541e800e9fbb02a3780fe95",
    "datasets": [
     "justice-for-rural-communities-observatory-pilot"
    ],
@@ -1586,6 +1606,7 @@
    "description": "Research and intervention design for access to justice in remote, island, low-income and underserved communities.",
    "url": "https://github.com/bsdkijc-dev/justice-for-the-last-mile",
    "doi": null,
+   "swhid": "swh:1:snp:0f5c68eab5712ff6d7a107f9d53b814e6372a450",
    "datasets": [
     "justice-for-the-last-mile-synthetic-pilot"
    ],
@@ -1600,6 +1621,7 @@
    "description": "Legal-economic observatory on how access to justice affects Indonesian micro and small enterprises (UMKM).",
    "url": "https://github.com/bsdkijc-dev/justice-for-umkm-observatory",
    "doi": null,
+   "swhid": "swh:1:snp:49b4a6a3287ac750c9f2e610e21f15e64f0f3968",
    "datasets": [
     "justice-for-umkm-synthetic-pilot-v1"
    ],
@@ -1614,6 +1636,7 @@
    "description": "Docker Compose deployment configuration for a legal AI API with a Redis cache.",
    "url": "https://github.com/bsdkijc-dev/legal-ai-platform",
    "doi": "10.5281/zenodo.24420017",
+   "swhid": "swh:1:snp:9ea28101c3dca11f91dc511dde0d3d665e8f6a16",
    "datasets": [],
    "citation": "Mustafa, C. (2026). legal-ai-platform [Computer software]. GitHub. https://doi.org/10.5281/zenodo.24420017"
   },
@@ -1626,6 +1649,7 @@
    "description": "Framework connecting six access-to-justice observatories through shared metadata, provenance schemas and analysis modules.",
    "url": "https://github.com/bsdkijc-dev/ma-open-justice-public-prosperity",
    "doi": null,
+   "swhid": "swh:1:snp:7cc4378f176004a757f0954cbe99c7228973927f",
    "datasets": [
     "ma-open-justice-integration-observatory-p1"
    ],
@@ -1640,6 +1664,7 @@
    "description": "Pipeline turning Indonesian legal sources across 12 domains into traceable, plain-language legal literacy resources.",
    "url": "https://github.com/bsdkijc-dev/peoples-legal-knowledge-observatory",
    "doi": null,
+   "swhid": "swh:1:snp:98c047c1bc106e72423ae56be4fdba5f4aa15593",
    "datasets": [
     "peoples-legal-knowledge-observatory"
    ],

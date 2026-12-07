@@ -127,4 +127,31 @@ The same six datasets on Hugging Face (dataset cards with DOIs and How to cite):
 
 Data paper describing the six datasets: Mustafa, C. (2026). Six source-verified open datasets on the Indonesian judiciary (2015-2026). SSRN preprint, abstract 7775721: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7775721
 
+All 25 GitHub repositories are archived on Software Heritage (permanent snapshot identifiers, SWHID):
+- judiciary-policy-briefs: swh:1:snp:2b97e2967ba0232b6af9b9b243ed7a72e4e48c17
+- bsdkijc-dev: swh:1:snp:8ae4618b698d477b2388ae868bedea2c3eae3985
+- digital-public-sentiment-participation-observatory: swh:1:snp:be5bdfa9b14f67a74468207ef49f9ba99a2b190d
+- ijc-global-ai-justice-universe: swh:1:snp:f1a6f05cebcf7dda30476414db8daf6fbe0553f2
+- ijc-pipeline: swh:1:snp:34f011c5bd4a958bc4e88becd6938f99f47762d0
+- indonesia-judicial-regulatory-impact-observatory: swh:1:snp:7b506fb00505be0fd16ddb1c4510da2ac3b54302
+- indonesia-judiciary-national-prosperity: swh:1:snp:89b5aa110dae944b9c232e85c9498c28bcbe8df8
+- indonesia-labour-justice-observatory: swh:1:snp:739d7c63cf569e33034b5c8d9d90774a75890db5
+- indonesia-master-court-registry-2026: swh:1:snp:b6af414312699e7dd7287db7c229e9b275d2d85d
+- indonesia-open-justice-observatory: swh:1:snp:589cb7cb9d79825c2002c8cc18518b5752573a91
+- JPAIS: swh:1:snp:9de73059452ba00253bbb2076995c501f5b8bf81
+- japan-judicial-knowledge-audio-series: swh:1:snp:eb723f910050af869e1e277024deeaab6d42da3d
+- jdcl: swh:1:snp:2e28ea49cf73e1464d09234d61e36cc4324e6ad6
+- jpais-automation-suite: swh:1:snp:d53549c641fea50f9e3bdcd7cf6d3633f9c1bb27
+- jpais-opai: swh:1:snp:b9b823b0060deb811241721296fd1fcfbaae3490
+- judicial-knowledge-hub: swh:1:snp:0bc37824cfb58cf1abdc99f2808c12ae1fb1908f
+- judicial-transparency-indonesia-2023: swh:1:snp:121f0cd933bf32dcac7bea9a7f030f3c786bcd1b
+- judicial-transparency-indonesia-2024: swh:1:snp:1ed5057685a3f5a492debe5155926141e645c51a
+- judicial-transparency-indonesia-2025: swh:1:snp:dd3742568800d235972ad89a034ea1c5ee743aff
+- justice-for-rural-communities-observatory: swh:1:snp:e3b8f48b33070826b541e800e9fbb02a3780fe95
+- justice-for-the-last-mile: swh:1:snp:0f5c68eab5712ff6d7a107f9d53b814e6372a450
+- justice-for-umkm-observatory: swh:1:snp:49b4a6a3287ac750c9f2e610e21f15e64f0f3968
+- legal-ai-platform: swh:1:snp:9ea28101c3dca11f91dc511dde0d3d665e8f6a16
+- ma-open-justice-public-prosperity: swh:1:snp:7cc4378f176004a757f0954cbe99c7228973927f
+- peoples-legal-knowledge-observatory: swh:1:snp:98c047c1bc106e72423ae56be4fdba5f4aa15593
+
 All works are listed on ORCID: https://orcid.org/0000-0003-0037-497X
