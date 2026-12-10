@@ -155,3 +155,9 @@ All 25 GitHub repositories are archived on Software Heritage (permanent snapshot
 - peoples-legal-knowledge-observatory: swh:1:snp:98c047c1bc106e72423ae56be4fdba5f4aa15593
 
 All works are listed on ORCID: https://orcid.org/0000-0003-0037-497X
+## PFII Court readiness research (2026-12-10)
+- PFII Court Readiness Micro-Architecture (UU Nomor 6 Tahun 2026), by Cecep Mustafa (ORCID 0000-0003-0037-497X). DOI: https://doi.org/10.34740/kaggle/dsv/23883157
+- Page: https://bsdkijc-dev.github.io/bsdkijc-dev/pfii-court-readiness.html
+- Kaggle: https://www.kaggle.com/datasets/judicialcollege/pfii-court-readiness-architecture-uu-62026
+- GitHub: https://github.com/bsdkijc-dev/pfii-court-readiness-architecture
+- Status: independent research (PROPOSED_POLICY), not an official Mahkamah Agung RI publication.
