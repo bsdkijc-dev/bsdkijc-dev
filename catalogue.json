@@ -4,13 +4,35 @@
   "orcid": "https://orcid.org/0000-0003-0037-497X",
   "affiliation": "Indonesian Judicial College (IJC)"
  },
- "generated": "2026-12-08",
+ "generated": "2026-12-11",
  "counts": {
-  "kaggle_datasets": 45,
+  "kaggle_datasets": 46,
   "kaggle_notebooks": 38,
-  "github_repositories": 25
+  "github_repositories": 26
  },
  "kaggle_datasets": [
+  {
+   "title": "PFII Court Readiness Architecture (UU 6/2026)",
+   "subtitle": "Readiness blueprint for Indonesia's PFII Court: law, process, tech and AI",
+   "url": "https://www.kaggle.com/datasets/judicialcollege/pfii-court-readiness-architecture-uu-62026",
+   "doi": "10.34740/kaggle/dsv/23883157",
+   "zenodo_doi": null,
+   "huggingface": null,
+   "licence": "CC BY 4.0",
+   "updated": "2026-12-11",
+   "bytes": 93500,
+   "tags": [
+    "law",
+    "government",
+    "finance",
+    "artificial intelligence",
+    "asia"
+   ],
+   "synthetic": false,
+   "repo": "pfii-court-readiness-architecture",
+   "citation": "Mustafa, C. (2026). PFII Court Readiness Micro-Architecture (UU Nomor 6 Tahun 2026) [Data set]. Kaggle. https://doi.org/10.34740/kaggle/dsv/23883157",
+   "notebooks": []
+  },
   {
    "title": "Indonesia Access to Justice and Legal Aid",
    "subtitle": "Verified BPHN, Badilum Posbakum, and Mahkamah Agung Prodeo statistics",
@@ -1293,6 +1315,21 @@
   }
  ],
  "github_repositories": [
+  {
+   "name": "pfii-court-readiness-architecture",
+   "licence": "CC BY 4.0 (docs, data) / MIT (code)",
+   "updated": "2026-12-10",
+   "language": "Python",
+   "pages": null,
+   "description": "PFII Court readiness architecture (UU 6/2026): legal sources, process, enterprise architecture, AI governance and maturity model. Independent research.",
+   "url": "https://github.com/bsdkijc-dev/pfii-court-readiness-architecture",
+   "doi": "10.34740/kaggle/dsv/23883157",
+   "swhid": null,
+   "datasets": [
+    "https://www.kaggle.com/datasets/judicialcollege/pfii-court-readiness-architecture-uu-62026"
+   ],
+   "citation": "Mustafa, C. (2026). PFII Court Readiness Micro-Architecture (UU Nomor 6 Tahun 2026) [Data set]. Kaggle. https://doi.org/10.34740/kaggle/dsv/23883157"
+  },
   {
    "name": "bsdkijc-dev",
    "licence": null,
